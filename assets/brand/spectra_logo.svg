@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 32" width="132" height="32" role="img" aria-label="Spectra">
+  <title>Spectra</title>
+  <!-- Orbit icon: planet in theme rust, ring and moon in theme ink. Flat colours only. -->
+  <g transform="rotate(-20 14 16)" fill="none" stroke="#1E2329" stroke-width="1.6" stroke-linecap="round">
+    <ellipse cx="14" cy="16" rx="12.5" ry="4.2"/>
+  </g>
+  <circle cx="14" cy="16" r="7.5" fill="#9A4A2F"/>
+  <!-- Front half of the ring, drawn over the planet. -->
+  <g transform="rotate(-20 14 16)" fill="none" stroke="#1E2329" stroke-width="1.6" stroke-linecap="round">
+    <path d="M1.5 16 A12.5 4.2 0 0 0 26.5 16"/>
+  </g>
+  <circle cx="25.6" cy="8.4" r="1.8" fill="#1E2329"/>
+  <text x="35" y="23" font-family="'Source Sans 3', 'Source Sans Pro', 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="21" font-weight="700" letter-spacing="0.2" fill="#1E2329">Spectra</text>
+</svg>

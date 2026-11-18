@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 32" width="30" height="32" role="img" aria-label="Spectra">
+  <title>Spectra</title>
+  <!-- Same orbit icon as spectra_logo.svg, without the wordmark (collapsed sidebar). -->
+  <g transform="rotate(-20 14 16)" fill="none" stroke="#1E2329" stroke-width="1.6" stroke-linecap="round">
+    <ellipse cx="14" cy="16" rx="12.5" ry="4.2"/>
+  </g>
+  <circle cx="14" cy="16" r="7.5" fill="#9A4A2F"/>
+  <g transform="rotate(-20 14 16)" fill="none" stroke="#1E2329" stroke-width="1.6" stroke-linecap="round">
+    <path d="M1.5 16 A12.5 4.2 0 0 0 26.5 16"/>
+  </g>
+  <circle cx="25.6" cy="8.4" r="1.8" fill="#1E2329"/>
+</svg>

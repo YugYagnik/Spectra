@@ -1,0 +1,21 @@
+# Spectra visual theme: light, restrained, one muted accent.
+[theme]
+base = "light"
+# Muted Martian rust: links, buttons and selected controls only.
+primaryColor = "#9A4A2F"
+backgroundColor = "#FBFAF8"
+secondaryBackgroundColor = "#F1EEEA"
+textColor = "#1E2329"
+linkColor = "#9A4A2F"
+borderColor = "#DDD8D2"
+showWidgetBorder = true
+font = "sans-serif"
+baseRadius = "0.5rem"
+# Okabe-Ito palette: distinguishable with common colour-vision deficiencies.
+chartCategoricalColors = ["#000000", "#0072B2", "#E69F00", "#009E73", "#CC79A7", "#56B4E9", "#D55E00", "#F0E442"]
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

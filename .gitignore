@@ -1,0 +1,51 @@
+# Downloaded reference archives (large; fetched from the official source).
+# Only the downloaded archive folder is excluded; Data/README.md is tracked.
+Data/usgs_splib07/
+
+# Generated data (keep source data documentation tracked)
+Data/generated/
+Data/cache/
+
+# Python / tooling
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.egg-info/
+
+# Generated test reports
+junit*.xml
+test-results/
+test-reports/
+report.html
+
+# Node / frontend (for the planned React app)
+node_modules/
+dist/
+.vite/
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Temporary and editor files
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini

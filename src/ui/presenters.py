@@ -1,10 +1,10 @@
 """
 Pure functions that turn matching results into tables and text for the UI.
 
-No Streamlit calls, so everything here is unit-testable.  Wording rules: a
-lower score means a closer numerical match; scores are not probabilities;
-a candidate is not an identification; results are limited to the reference
-spectra that were supplied.
+No Streamlit calls, so everything here is unit-testable.  The scientific
+interpretation and limitation wording itself lives in ``src.services.messages``
+(shared with other frontends); it is re-exported here under the original
+names.  This module keeps the Streamlit-specific display formatting.
 """
 
 from __future__ import annotations
@@ -13,48 +13,16 @@ from typing import Any
 
 import pandas as pd
 
+from src.services.messages import (  # noqa: F401  (re-exported, original public names)
+    GRID_EXPLANATION,
+    METHOD_EXPLANATIONS,
+    NO_CONSENT_MESSAGE,
+    RESAMPLING_LIMITATIONS,
+    method_explanation,
+)
+from src.services import messages
 from src.spectral.matching import METHODS, MatchConfig, MatchReport
 from src.spectral.user_input import GridPlan, PreparedUpload
-
-METHOD_EXPLANATIONS: dict[str, str] = {
-    "sam": (
-        "The Spectral Angle Mapper treats each spectrum as a direction and measures the "
-        "angle between them, in radians. 0 means the same shape. It ignores overall "
-        "brightness, so a darker or brighter sample of the same material can still score well."
-    ),
-    "rmse": (
-        "Root mean square error is the typical difference between the two spectra, "
-        "channel by channel, in reflectance units after any preprocessing. 0 means "
-        "identical values. It is sensitive to overall brightness unless you normalise "
-        "or remove the continuum."
-    ),
-}
-
-GRID_EXPLANATION = (
-    "Two spectra can only be compared channel by channel when their values are at the "
-    "same wavelengths. The reference spectra were measured at the wavelengths of the "
-    "USGS Beckman spectrometer; your file uses different wavelengths."
-)
-
-RESAMPLING_LIMITATIONS: tuple[str, ...] = (
-    "Values at reference wavelengths are estimated by straight-line interpolation "
-    "between your neighbouring measured points. They are estimates, not measurements.",
-    "No extrapolation: reference wavelengths outside your measured range are left out.",
-    "Interpolation never bridges a gap in your data.",
-    "This is not an instrument-response (bandpass) convolution. Your spectrum keeps "
-    "the resolution of the instrument that measured it, so narrow absorption features "
-    "can differ from the references for instrumental reasons.",
-    "The reference spectra are not changed.",
-)
-
-NO_CONSENT_MESSAGE = (
-    "The comparison has not been run because resampling has not been approved. "
-    "Without resampling, your spectrum cannot be compared with the references."
-)
-
-
-def method_explanation(method_key: str) -> str:
-    return METHOD_EXPLANATIONS[method_key]
 
 
 def format_score(value: float) -> str:
@@ -66,15 +34,7 @@ def _range(r: tuple[float, float]) -> str:
 
 
 def interpretation_notes(report: MatchReport, n_references: int) -> list[str]:
-    method = METHODS[report.method]
-    return [
-        f"Lower scores mean a closer numerical match ({method.score_units}).",
-        "Scores are not probabilities or confidence levels.",
-        "A ranked candidate is not a confirmed mineral identification. Confirming a "
-        "mineral needs diagnostic absorption features, context and independent evidence.",
-        f"Only {n_references} laboratory reference spectra were compared. A material "
-        "that is not in this library cannot appear, and the top candidate may still be wrong.",
-    ]
+    return messages.interpretation_notes(METHODS[report.method].score_units, n_references)
 
 
 def candidates_table(report: MatchReport) -> pd.DataFrame:

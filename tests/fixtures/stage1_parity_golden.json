@@ -1,0 +1,2396 @@
+{
+ "description": "Output of the ORIGINAL Streamlit spectrum-page workflow at baseline commit 98d55ac (src/ui/pages/spectrum.py before Stage 1), captured by driving the page with Streamlit AppTest. Used by tests/test_spectrum_workflow.py to prove the extracted workflow is scientifically identical.",
+ "captured_at_commit": "98d55ac2044a09061d7c1d3caa77f3120a5d85dc",
+ "tracked_files_modified_at_capture": false,
+ "untracked_at_capture": ["tests/fixtures/"],
+ "numpy": "2.5.4",
+ "pandas": "3.1.0",
+ "cases": {
+  "kaolinite_sam_default": {
+   "csv": "wavelength_nm,reflectance\r\n400.0,0.5268823758759581\r\n405.0,0.5371968226497666\r\n410.0,0.5481541485214277\r\n415.0,0.55671249026872\r\n420.0,0.5661608824936367\r\n425.0,0.573649630787116\r\n430.0,0.5819735455336318\r\n435.0,0.5894723529840201\r\n440.0,0.5970611148192\r\n445.0,0.6034644799870132\r\n450.0,0.6093160662400001\r\n455.0,0.6140108396\r\n460.0,0.6192214444285243\r\n465.0,0.6241268773366\r\n470.0,0.6295275849636897\r\n475.0,0.63322366419168\r\n480.0,0.6389266279280603\r\n485.0,0.6427382468\r\n490.0,0.6474127292092522\r\n495.0,0.65165126088892\r\n500.0,0.6556021709045091\r\n505.0,0.6587344943492636\r\n510.0,0.6635530330576507\r\n515.0,0.6680364264704247\r\n520.0,0.6715598487416075\r\n525.0,0.6745717588364684\r\n530.0,0.6784137467154672\r\n535.0,0.6820509927621676\r\n540.0,0.6848738676618469\r\n545.0,0.6866370819915799\r\n550.0,0.6898878036499565\r\n555.0,0.691989876605646\r\n560.0,0.6962109700937115\r\n565.0,0.6973021171852118\r\n570.0,0.6989697344356166\r\n575.0,0.7010368280753208\r\n580.0,0.7048496829735647\r\n585.0,0.7049321736178562\r\n590.0,0.707468583206612\r\n595.0,0.709902294199262\r\n600.0,0.7128562153638223\r\n605.0,0.7144787120828016\r\n610.0,0.7163635716637687\r\n615.0,0.7183244123609955\r\n620.0,0.7194968991656792\r\n625.0,0.7210325535885798\r\n630.0,0.7222375725912\r\n635.0,0.7250048643220833\r\n640.0,0.7266843570821239\r\n645.0,0.7284201503079831\r\n650.0,0.7302942641408422\r\n655.0,0.730188600281843\r\n660.0,0.7322655145937188\r\n665.0,0.7338085941701018\r\n670.0,0.7360898296465677\r\n675.0,0.7366405364640863\r\n680.0,0.7390485731778558\r\n685.0,0.7393511702457376\r\n690.0,0.7421042951946721\r\n695.0,0.7432911726497824\r\n700.0,0.7425437703576253\r\n705.0,0.7447590732582988\r\n710.0,0.7463527854529819\r\n715.0,0.7484449277154758\r\n720.0,0.7467126748592028\r\n725.0,0.7512308199626195\r\n730.0,0.7524477347419811\r\n735.0,0.7514454297143658\r\n740.0,0.7514308508643172\r\n745.0,0.7538554480187203\r\n750.0,0.7553616465471942\r\n755.0,0.7555854548965223\r\n760.0,0.757097139151722\r\n765.0,0.7571812148753141\r\n770.0,0.7562878274538327\r\n775.0,0.7578634726736223\r\n780.0,0.7584401070520155\r\n785.0,0.7588998261356\r\n790.0,0.7582378532982869\r\n795.0,0.7579825593867616\r\n800.0,0.7589235388131014\r\n805.0,0.7601619069695681\r\n810.0,0.7601938358141838\r\n815.0,0.762553758654864\r\n820.0,0.7645790225244984\r\n825.0,0.7650856718155479\r\n830.0,0.7653015335205722\r\n835.0,0.7659795298858836\r\n840.0,0.7664510007605134\r\n845.0,0.7659348319815199\r\n850.0,0.7639371419930701\r\n855.0,0.7637409909830426\r\n860.0,0.7641904814372049\r\n865.0,0.7654210055389519\r\n870.0,0.7666515296406988\r\n875.0,0.7654085653333333\r\n880.0,0.7635472366533218\r\n885.0,0.7628276509292881\r\n890.0,0.7638207081830806\r\n895.0,0.7645219773750894\r\n900.0,0.7640561089092209\r\n905.0,0.7639723140667382\r\n910.0,0.7654167755111996\r\n915.0,0.7668039661486961\r\n920.0,0.7679620821486961\r\n925.0,0.7682681422766756\r\n930.0,0.7651661067211201\r\n935.0,0.7633048799996701\r\n940.0,0.7633048199997451\r\n945.0,0.7605450331005973\r\n950.0,0.757628840391079\r\n955.0,0.7568466823464741\r\n960.0,0.754674564426819\r\n965.0,0.7531326764948684\r\n970.0,0.7578182515688918\r\n975.0,0.762413066884943\r\n980.0,0.7684084430429303\r\n985.0,0.7710240851629704\r\n990.0,0.7706894066259826\r\n995.0,0.7704364238092795\r\n1000.0,0.77329364\r\n1005.0,0.7696436066666668\r\n1010.0,0.7720591680000001\r\n1015.0,0.7734449120000001\r\n1020.0,0.7727907970909091\r\n1025.0,0.7720801896\r\n1030.0,0.7727211448000001\r\n1035.0,0.7737953296\r\n1040.0,0.7740670547703754\r\n1045.0,0.7733314467472\r\n1050.0,0.7731508887460801\r\n1055.0,0.77440584433184\r\n1060.0,0.7725728674200001\r\n1065.0,0.77384427598368\r\n1070.0,0.7733710025009101\r\n1075.0,0.7732410824\r\n1080.0,0.7741871480000001\r\n1085.0,0.7740853888000001\r\n1090.0,0.7740775480000001\r\n1095.0,0.7749541736000001\r\n1100.0,0.7740625728000001\r\n1105.0,0.7737598456\r\n1110.0,0.7740078760000001\r\n1115.0,0.7731799328000001\r\n1120.0,0.7742530408000001\r\n1125.0,0.7747359968\r\n1130.0,0.775393552\r\n1135.0,0.7748394136000001\r\n1140.0,0.7745881728\r\n1145.0,0.7749473600000001\r\n1150.0,0.7737598016\r\n1155.0,0.7734657768000001\r\n1160.0,0.7734846608\r\n1165.0,0.7748149106615733\r\n1170.0,0.7746591943227872\r\n1175.0,0.7750262002795201\r\n1180.0,0.7769089260996801\r\n1185.0,0.7765589946138123\r\n1190.0,0.7737083176\r\n1195.0,0.7751240488\r\n1200.0,0.7729616144\r\n1205.0,0.7712874000000001\r\n1210.0,0.772775904\r\n1215.0,0.7701100200000001\r\n1220.0,0.7673605208000001\r\n1225.0,0.7659468872\r\n1230.0,0.7613446216\r\n1235.0,0.7575005248000001\r\n1240.0,0.7575213112000001\r\n1245.0,0.7579456624\r\n1250.0,0.7595179672\r\n1255.0,0.7615673392000001\r\n1260.0,0.7634019928\r\n1265.0,0.7635446904\r\n1270.0,0.7637850030637787\r\n1275.0,0.76210811098608\r\n1280.0,0.75855046728272\r\n1285.0,0.7519403831424\r\n1290.0,0.74707501115968\r\n1295.0,0.74123639600496\r\n1300.0,0.7358677611818073\r\n1305.0,0.7329356767664001\r\n1310.0,0.7266587173358401\r\n1315.0,0.72523662021616\r\n1320.0,0.72154023813232\r\n1325.0,0.7191565057137601\r\n1330.0,0.7150689818963201\r\n1335.0,0.71416409070944\r\n1340.0,0.71482917295808\r\n1345.0,0.7103537343395201\r\n1350.0,0.6988222129944002\r\n1355.0,0.6810517033569601\r\n1360.0,0.67658144427568\r\n1365.0,0.6775698257753601\r\n1370.0,0.6784402481847964\r\n1375.0,0.6672425256000001\r\n1380.0,0.6464778528\r\n1385.0,0.6185217424\r\n1390.0,0.5810792672\r\n1395.0,0.5537471568\r\n1400.0,0.5589904096\r\n1405.0,0.5729200856000001\r\n1410.0,0.5667254752\r\n1415.0,0.545896102054201\r\n1420.0,0.6262357855822396\r\n1425.0,0.6970647676614399\r\n1430.0,0.7181935837936\r\n1435.0,0.72991670229424\r\n1440.0,0.73798509734496\r\n1445.0,0.74279931781216\r\n1450.0,0.74601436130944\r\n1455.0,0.74929552261808\r\n1460.0,0.75399883411488\r\n1465.0,0.7560971722924801\r\n1470.0,0.7567935045745485\r\n1475.0,0.759528616\r\n1480.0,0.760799348\r\n1485.0,0.7611124992\r\n1490.0,0.7616388328000001\r\n1495.0,0.7603566640000001\r\n1500.0,0.760535304\r\n1505.0,0.7646625384000001\r\n1510.0,0.7642648360000001\r\n1515.0,0.7663196208\r\n1520.0,0.7683719648\r\n1525.0,0.7680412128\r\n1530.0,0.7680207379667268\r\n1535.0,0.7701673446267896\r\n1540.0,0.7709249520000001\r\n1545.0,0.770502392\r\n1550.0,0.7681952722898715\r\n1555.0,0.7688359531978467\r\n1560.0,0.7701059093014218\r\n1565.0,0.7692310813742558\r\n1570.0,0.769675923761296\r\n1575.0,0.7690184697142857\r\n1580.0,0.7685553611428572\r\n1585.0,0.7686346022857143\r\n1590.0,0.7707435851428572\r\n1595.0,0.771257188\r\n1600.0,0.7709660965714286\r\n1605.0,0.7703927651428573\r\n1610.0,0.7721932068571429\r\n1615.0,0.7721931263974628\r\n1620.0,0.7702869658922588\r\n1625.0,0.769804241359752\r\n1630.0,0.7686632160000001\r\n1635.0,0.7678370470005572\r\n1640.0,0.768403843669081\r\n1645.0,0.7688527355730286\r\n1650.0,0.7690235678321143\r\n1655.0,0.7689296948674449\r\n1660.0,0.7688379418924873\r\n1665.0,0.7662387712622181\r\n1670.0,0.7637858511457295\r\n1675.0,0.7641813285996641\r\n1680.0,0.7644056541846774\r\n1685.0,0.7646753040000001\r\n1690.0,0.765297424\r\n1695.0,0.764265392\r\n1700.0,0.7621305920000001\r\n1705.0,0.7630321007311409\r\n1710.0,0.7628574837788\r\n1715.0,0.7610685437788001\r\n1720.0,0.7599582294063676\r\n1725.0,0.7586278120000001\r\n1730.0,0.755738272\r\n1735.0,0.7537335190000001\r\n1740.0,0.752318624\r\n1745.0,0.751455934\r\n1750.0,0.751511502\r\n1755.0,0.752944457\r\n1760.0,0.7508600183621296\r\n1765.0,0.7481081874383141\r\n1770.0,0.7462040750411241\r\n1775.0,0.7424953862368\r\n1780.0,0.7375835462368\r\n1785.0,0.7350485136997\r\n1790.0,0.7325787554382002\r\n1795.0,0.7302068454382001\r\n1800.0,0.7278803429225539\r\n1805.0,0.7255652095902401\r\n1810.0,0.7240447215902401\r\n1815.0,0.7225242323794401\r\n1820.0,0.72094320437944\r\n1825.0,0.7193622736576801\r\n1830.0,0.7226451576576802\r\n1835.0,0.72592793281952\r\n1840.0,0.7237689088195199\r\n1845.0,0.721610023108\r\n1850.0,0.726365423108\r\n1855.0,0.73112073063168\r\n1860.0,0.7312523146316801\r\n1865.0,0.7313838287623524\r\n1870.0,0.7280219463811762\r\n1875.0,0.724660064\r\n1880.0,0.71959758\r\n1885.0,0.7145350960000001\r\n1890.0,0.7101818560000001\r\n1895.0,0.705828616\r\n1900.0,0.70190134\r\n1905.0,0.6979740640000001\r\n1910.0,0.692764976\r\n1915.0,0.687555888\r\n1920.0,0.687439896\r\n1925.0,0.687323904\r\n1930.0,0.6874409691706518\r\n1935.0,0.68755799557248\r\n1940.0,0.68573661957248\r\n1945.0,0.68391531784944\r\n1950.0,0.6858077898494401\r\n1955.0,0.6877002353968801\r\n1960.0,0.68827007939688\r\n1965.0,0.6888399334713053\r\n1970.0,0.6899134987356527\r\n1975.0,0.6909870640000001\r\n1980.0,0.6893218760000001\r\n1985.0,0.6876566880000001\r\n1990.0,0.687569928\r\n1995.0,0.687483168\r\n2000.0,0.6862117647140329\r\n2005.0,0.6849403614280658\r\n2010.0,0.6841920269664801\r\n2015.0,0.68344370296648\r\n2020.0,0.6807701414720001\r\n2025.0,0.6780965414720002\r\n2030.0,0.6758173695832801\r\n2035.0,0.67353820558328\r\n2040.0,0.6710737012901601\r\n2045.0,0.6686091932901602\r\n2050.0,0.6665573050376001\r\n2055.0,0.6645054250376001\r\n2060.0,0.65926922072536\r\n2065.0,0.6540329527253599\r\n2070.0,0.6490694776346962\r\n2075.0,0.6441060080000001\r\n2080.0,0.638120892\r\n2085.0,0.632135776\r\n2090.0,0.628037504\r\n2095.0,0.6239392320000001\r\n2100.0,0.6219614520000001\r\n2105.0,0.619983672\r\n2110.0,0.608694768\r\n2115.0,0.5974058640000001\r\n2120.0,0.59394188\r\n2125.0,0.590477896\r\n2130.0,0.579688288\r\n2135.0,0.5688986800000001\r\n2140.0,0.541224076\r\n2145.0,0.513549472\r\n2150.0,0.48413164799999997\r\n2155.0,0.454713824\r\n2160.0,0.44463346000000004\r\n2165.0,0.43455309599999997\r\n2170.0,0.439884136\r\n2175.0,0.445215176\r\n2180.0,0.44393053915363156\r\n2185.0,0.4426457677632005\r\n2190.0,0.4346339277632001\r\n2195.0,0.42662168233840875\r\n2200.0,0.39833860283079564\r\n2205.0,0.3700555233231826\r\n2210.0,0.40040285801279896\r\n2215.0,0.4307525380128004\r\n2220.0,0.4757518860019815\r\n2225.0,0.5207518200013224\r\n2230.0,0.5268304584428001\r\n2235.0,0.5329083184427998\r\n2240.0,0.5303961302472\r\n2245.0,0.5278837702471999\r\n2250.0,0.52714172684016\r\n2255.0,0.52639971884016\r\n2260.0,0.52267272654104\r\n2265.0,0.5189456745410398\r\n2270.0,0.5116801053128\r\n2275.0,0.5044144653128003\r\n2280.0,0.4994296116961602\r\n2285.0,0.49444480369616023\r\n2290.0,0.48575099387768034\r\n2295.0,0.47705710987768035\r\n2300.0,0.4730848394435201\r\n2305.0,0.4691126634435201\r\n2310.0,0.45972678371976\r\n2315.0,0.4503407957197596\r\n2320.0,0.4504055033510335\r\n2325.0,0.45047040000000005\r\n2330.0,0.453598212\r\n2335.0,0.45672602400000006\r\n2340.0,0.451687836\r\n2345.0,0.446649648\r\n2350.0,0.43934009199999996\r\n2355.0,0.432030536\r\n2360.0,0.432330992\r\n2365.0,0.432631448\r\n2370.0,0.42371902800000005\r\n2375.0,0.4148066080000001\r\n2380.0,0.41121258623616574\r\n2385.0,0.40761856447233147\r\n2390.0,0.4111858002056543\r\n2395.0,0.4165431265295638\r\n2400.0,0.42190045285347333\r\n2405.0,0.421107551454797\r\n2410.0,0.4203145270491058\r\n2415.0,0.41952150264341476\r\n2420.0,0.4165086544410616\r\n2425.0,0.4101660705437157\r\n2430.0,0.4038234866463697\r\n2435.0,0.39748090274902365\r\n2440.0,0.39113831885167766\r\n2445.0,0.3862906397222152\r\n2450.0,0.3814429904914461\r\n2455.0,0.37659534126067695\r\n2460.0,0.3717476920299078\r\n2465.0,0.3669000427991387\r\n2470.0,0.36237529528024015\r\n2475.0,0.3579312832802401\r\n2480.0,0.35348727128024005\r\n2485.0,0.34904325928023994\r\n2490.0,0.3445992472802399\r\n2495.0,0.34015523528023983\r\n2500.0,0.33765251626002657\r\n",
+   "file_name": null,
+   "wavelength_unit": "nm",
+   "reflectance_scale": "fraction",
+   "resampling_consent": true,
+   "config": {
+    "method": "sam",
+    "wavelength_range_nm": null,
+    "continuum_removal": false,
+    "normalisation": null
+   },
+   "result_key": "a89305d87ddb46e4b54480d523b131150b8a291ccbe1f32418c7433ad05f0cff",
+   "resampled": true,
+   "n_references": 8,
+   "unknown_sha256": "eb0009554ccaf0b671d48e431f6c192bee7457cbc21337c1e85e82de82dc5d76",
+   "unknown_operations": [
+    "no unit conversion (input already in nm and reflectance fraction)",
+    "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+    "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)"
+   ],
+   "report": {
+    "unknown_name": "uploaded spectrum",
+    "status": "candidates_ranked",
+    "method": "sam",
+    "method_label": "Spectral Angle Mapper (SAM)",
+    "score_name": "spectral_angle_rad",
+    "score_kind": "distance",
+    "lower_is_better": true,
+    "config": {
+     "method": "sam",
+     "wavelength_range_nm": null,
+     "continuum_removal": false,
+     "normalisation": null,
+     "min_channels": 30,
+     "min_span_nm": 100.0
+    },
+    "candidates": [
+     {
+      "rank": 1,
+      "reference_name": "Kaolinite (KGa-1)",
+      "mineral_name": "Kaolinite",
+      "catalogue_key": "kaolinite_kga1",
+      "sample_id": "KGa-1",
+      "spectrometer_code": "BECKb",
+      "instrument_family": "BECK",
+      "method": "sam",
+      "method_label": "Spectral Angle Mapper (SAM)",
+      "score_name": "spectral_angle_rad",
+      "score": 0.0028062157091067116,
+      "score_kind": "distance",
+      "score_units": "radians",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.06819703132298263,
+      "n_channels": 415,
+      "wavelength_range_nm": [
+       401.09998,
+       2496.0000999999997
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "restriction to channels valid in both spectra"
+      ],
+      "unknown_operations": [
+       "no unit conversion (input already in nm and reflectance fraction)",
+       "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 2 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 63 channel(s) excluded"
+      ],
+      "warnings": [
+       "'uploaded spectrum' was resampled by linear interpolation without instrument-response convolution. Sharing wavelength centres does not give the two spectra equivalent spectral resolution; narrow absorption features may differ for instrumental reasons.",
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed.",
+       "'uploaded spectrum' was linearly interpolated onto USGS Beckman grid (480 channels). This is NOT an instrument-response (bandpass) convolution: the result keeps the source instrument's resolution, not that of the target grid, and is not equivalent to a measurement on the target instrument. Fine absorption detail may be misrepresented."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Filename labels are reproduced verbatim; their meaning is not defined in the ASCII archive and is not interpreted here.",
+       "'(wxl)' must NOT be read as a crystallinity statement; the archive does not define it.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed."
+      ],
+      "details": {
+       "spectral_angle_deg": 0.16078431653512612
+      },
+      "resolution_status": "resampled_without_convolution",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 2,
+      "reference_name": "Montmorillonite (SWy-1)",
+      "mineral_name": "Montmorillonite",
+      "catalogue_key": "montmorillonite_swy1",
+      "sample_id": "SWy-1",
+      "spectrometer_code": "BECKb",
+      "instrument_family": "BECK",
+      "method": "sam",
+      "method_label": "Spectral Angle Mapper (SAM)",
+      "score_name": "spectral_angle_rad",
+      "score": 0.07100324703208934,
+      "score_kind": "distance",
+      "score_units": "radians",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.07606709588949377,
+      "n_channels": 415,
+      "wavelength_range_nm": [
+       401.09998,
+       2496.0000999999997
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "restriction to channels valid in both spectra"
+      ],
+      "unknown_operations": [
+       "no unit conversion (input already in nm and reflectance fraction)",
+       "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 2 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 63 channel(s) excluded"
+      ],
+      "warnings": [
+       "'uploaded spectrum' was resampled by linear interpolation without instrument-response convolution. Sharing wavelength centres does not give the two spectra equivalent spectral resolution; narrow absorption features may differ for instrumental reasons.",
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed.",
+       "'uploaded spectrum' was linearly interpolated onto USGS Beckman grid (480 channels). This is NOT an instrument-response (bandpass) convolution: the result keeps the source instrument's resolution, not that of the target grid, and is not equivalent to a measurement on the target instrument. Fine absorption detail may be misrepresented."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "NOT representative of Martian Fe/Mg smectites. Montmorillonite is an Al-rich smectite species; Fe/Mg smectites such as nontronite and saponite are different minerals. This entry is a montmorillonite reference only.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed."
+      ],
+      "details": {
+       "spectral_angle_deg": 4.068186386663507
+      },
+      "resolution_status": "resampled_without_convolution",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 3,
+      "reference_name": "Labradorite (HS17.3B)",
+      "mineral_name": "Labradorite",
+      "catalogue_key": "labradorite_hs17_3b",
+      "sample_id": "HS17.3B",
+      "spectrometer_code": "BECKc",
+      "instrument_family": "BECK",
+      "method": "sam",
+      "method_label": "Spectral Angle Mapper (SAM)",
+      "score_name": "spectral_angle_rad",
+      "score": 0.1470703429215831,
+      "score_kind": "distance",
+      "score_units": "radians",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.026631235468875747,
+      "n_channels": 414,
+      "wavelength_range_nm": [
+       401.09998,
+       2496.0000999999997
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "restriction to channels valid in both spectra"
+      ],
+      "unknown_operations": [
+       "no unit conversion (input already in nm and reflectance fraction)",
+       "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)",
+       "channel exclusion (not valid in both spectra): 1 channel(s) excluded"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 3 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 63 channel(s) excluded"
+      ],
+      "warnings": [
+       "'uploaded spectrum' was resampled by linear interpolation without instrument-response convolution. Sharing wavelength centres does not give the two spectra equivalent spectral resolution; narrow absorption features may differ for instrumental reasons.",
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed.",
+       "'uploaded spectrum' was linearly interpolated onto USGS Beckman grid (480 channels). This is NOT an instrument-response (bandpass) convolution: the result keeps the source instrument's resolution, not that of the target grid, and is not equivalent to a measurement on the target instrument. Fine absorption detail may be misrepresented."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed.",
+       "This is the only Beckman labradorite. It has one deleted channel at 0.843 um in addition to two at the short-wavelength end.",
+       "Plagioclase generally shows few strong VNIR absorptions, so this entry may be of limited use for VNIR discrimination (general expectation; not tested on this spectrum)."
+      ],
+      "details": {
+       "spectral_angle_deg": 8.426509940948433
+      },
+      "resolution_status": "resampled_without_convolution",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 4,
+      "reference_name": "Enstatite (NMNH128288)",
+      "mineral_name": "Enstatite",
+      "catalogue_key": "enstatite_nmnh128288",
+      "sample_id": "NMNH128288",
+      "spectrometer_code": "BECKc",
+      "instrument_family": "BECK",
+      "method": "sam",
+      "method_label": "Spectral Angle Mapper (SAM)",
+      "score_name": "spectral_angle_rad",
+      "score": 0.17370157839045886,
+      "score_kind": "distance",
+      "score_units": "radians",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.025004979880650924,
+      "n_channels": 415,
+      "wavelength_range_nm": [
+       401.09998,
+       2496.0000999999997
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "restriction to channels valid in both spectra"
+      ],
+      "unknown_operations": [
+       "no unit conversion (input already in nm and reflectance fraction)",
+       "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 5 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 60 channel(s) excluded"
+      ],
+      "warnings": [
+       "'uploaded spectrum' was resampled by linear interpolation without instrument-response convolution. Sharing wavelength centres does not give the two spectra equivalent spectral resolution; narrow absorption features may differ for instrumental reasons.",
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed.",
+       "'uploaded spectrum' was linearly interpolated onto USGS Beckman grid (480 channels). This is NOT an instrument-response (bandpass) convolution: the result keeps the source instrument's resolution, not that of the target grid, and is not equivalent to a measurement on the target instrument. Fine absorption detail may be misrepresented."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed.",
+       "UNRESOLVED: whether an Fe-bearing orthopyroxene (Bronzite HS9.3B, BECKc, Record 2033; Hypersthene NMNHC2368, BECKb, Record 5268; or the Hypersthene PYX02.a-h BECKc series) is a better Mars-relevant reference cannot be decided from this archive, which carries no compositions. This enstatite is the only Beckman enstatite."
+      ],
+      "details": {
+       "spectral_angle_deg": 9.952367336534115
+      },
+      "resolution_status": "resampled_without_convolution",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 5,
+      "reference_name": "Olivine (GDS71.b)",
+      "mineral_name": "Olivine",
+      "catalogue_key": "olivine_gds71b",
+      "sample_id": "GDS71.b",
+      "spectrometer_code": "BECKb",
+      "instrument_family": "BECK",
+      "method": "sam",
+      "method_label": "Spectral Angle Mapper (SAM)",
+      "score_name": "spectral_angle_rad",
+      "score": 0.19870655827110978,
+      "score_kind": "distance",
+      "score_units": "radians",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.07349290033079992,
+      "n_channels": 415,
+      "wavelength_range_nm": [
+       401.09998,
+       2496.0000999999997
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "restriction to channels valid in both spectra"
+      ],
+      "unknown_operations": [
+       "no unit conversion (input already in nm and reflectance fraction)",
+       "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 13 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 52 channel(s) excluded"
+      ],
+      "warnings": [
+       "'uploaded spectrum' was resampled by linear interpolation without instrument-response convolution. Sharing wavelength centres does not give the two spectra equivalent spectral resolution; narrow absorption features may differ for instrumental reasons.",
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed.",
+       "'uploaded spectrum' was linearly interpolated onto USGS Beckman grid (480 channels). This is NOT an instrument-response (bandpass) convolution: the result keeps the source instrument's resolution, not that of the target grid, and is not equivalent to a measurement on the target instrument. Fine absorption detail may be misrepresented."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Filename labels are reproduced verbatim; their meaning is not defined in the ASCII archive and is not interpreted here.",
+       "'Fo91' is a label in the filename/title; the composition measurement behind it is not part of this archive.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed.",
+       "This sample has 13 deleted channels (3 near 0.21-0.22 um, 10 at 2.688-2.976 um), more than most catalogue entries.",
+       "GDS71.a (Fo91, '65um') is the sibling Beckman spectrum; GDS70.a-d are labelled Fo89, not Fo91."
+      ],
+      "details": {
+       "spectral_angle_deg": 11.38504715050495
+      },
+      "resolution_status": "resampled_without_convolution",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 6,
+      "reference_name": "Gypsum (HS333.3B)",
+      "mineral_name": "Gypsum",
+      "catalogue_key": "gypsum_hs333_3b",
+      "sample_id": "HS333.3B",
+      "spectrometer_code": "BECKa",
+      "instrument_family": "BECK",
+      "method": "sam",
+      "method_label": "Spectral Angle Mapper (SAM)",
+      "score_name": "spectral_angle_rad",
+      "score": 0.2721994586019097,
+      "score_kind": "distance",
+      "score_units": "radians",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.017275885284474823,
+      "n_channels": 414,
+      "wavelength_range_nm": [
+       401.09998,
+       2496.0000999999997
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "restriction to channels valid in both spectra"
+      ],
+      "unknown_operations": [
+       "no unit conversion (input already in nm and reflectance fraction)",
+       "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)",
+       "channel exclusion (not valid in both spectra): 1 channel(s) excluded"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 3 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 63 channel(s) excluded"
+      ],
+      "warnings": [
+       "'uploaded spectrum' was resampled by linear interpolation without instrument-response convolution. Sharing wavelength centres does not give the two spectra equivalent spectral resolution; narrow absorption features may differ for instrumental reasons.",
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed.",
+       "'uploaded spectrum' was linearly interpolated onto USGS Beckman grid (480 channels). This is NOT an instrument-response (bandpass) convolution: the result keeps the source instrument's resolution, not that of the target grid, and is not equivalent to a measurement on the target instrument. Fine absorption detail may be misrepresented."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Filename labels are reproduced verbatim; their meaning is not defined in the ASCII archive and is not interpreted here.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed.",
+       "SU2202 (BECKa) is the only other Beckman gypsum. HS333.3B was chosen provisionally because the same sample also appears in the ASD and Nicolet files (not used here)."
+      ],
+      "details": {
+       "spectral_angle_deg": 15.595880163635398
+      },
+      "resolution_status": "resampled_without_convolution",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 7,
+      "reference_name": "Jarosite (JR2501)",
+      "mineral_name": "Jarosite",
+      "catalogue_key": "jarosite_jr2501",
+      "sample_id": "JR2501",
+      "spectrometer_code": "BECKb",
+      "instrument_family": "BECK",
+      "method": "sam",
+      "method_label": "Spectral Angle Mapper (SAM)",
+      "score_name": "spectral_angle_rad",
+      "score": 0.2894753438863845,
+      "score_kind": "distance",
+      "score_units": "radians",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.3426881981911827,
+      "n_channels": 415,
+      "wavelength_range_nm": [
+       401.09998,
+       2496.0000999999997
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "restriction to channels valid in both spectra"
+      ],
+      "unknown_operations": [
+       "no unit conversion (input already in nm and reflectance fraction)",
+       "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 1 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 64 channel(s) excluded"
+      ],
+      "warnings": [
+       "'uploaded spectrum' was resampled by linear interpolation without instrument-response convolution. Sharing wavelength centres does not give the two spectra equivalent spectral resolution; narrow absorption features may differ for instrumental reasons.",
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed.",
+       "'uploaded spectrum' was linearly interpolated onto USGS Beckman grid (480 channels). This is NOT an instrument-response (bandpass) convolution: the result keeps the source instrument's resolution, not that of the target grid, and is not equivalent to a measurement on the target instrument. Fine absorption detail may be misrepresented."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Filename labels are reproduced verbatim; their meaning is not defined in the ASCII archive and is not interpreted here.",
+       "NATURAL/SYNTHETIC ORIGIN IS UNKNOWN. Do not describe this sample as natural. Four other Beckman jarosite spectra (GDS98, GDS99, GDS100, GDS101) are labelled 'Syn'; this one is not, which does not establish that it is natural.",
+       "Chosen provisionally; GDS99 'K_200C_Syn' (BECKa) was the earlier candidate."
+      ],
+      "details": {
+       "spectral_angle_deg": 16.58571547778797
+      },
+      "resolution_status": "resampled_without_convolution",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 8,
+      "reference_name": "Hematite (GDS27)",
+      "mineral_name": "Hematite",
+      "catalogue_key": "hematite_gds27",
+      "sample_id": "GDS27",
+      "spectrometer_code": "BECKa",
+      "instrument_family": "BECK",
+      "method": "sam",
+      "method_label": "Spectral Angle Mapper (SAM)",
+      "score_name": "spectral_angle_rad",
+      "score": 0.6321635420775672,
+      "score_kind": "distance",
+      "score_units": "radians",
+      "lower_is_better": true,
+      "score_gap_to_next": null,
+      "n_channels": 415,
+      "wavelength_range_nm": [
+       401.09998,
+       2496.0000999999997
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "restriction to channels valid in both spectra"
+      ],
+      "unknown_operations": [
+       "no unit conversion (input already in nm and reflectance fraction)",
+       "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 6 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 59 channel(s) excluded"
+      ],
+      "warnings": [
+       "'uploaded spectrum' was resampled by linear interpolation without instrument-response convolution. Sharing wavelength centres does not give the two spectra equivalent spectral resolution; narrow absorption features may differ for instrumental reasons.",
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed.",
+       "'uploaded spectrum' was linearly interpolated onto USGS Beckman grid (480 channels). This is NOT an instrument-response (bandpass) convolution: the result keeps the source instrument's resolution, not that of the target grid, and is not equivalent to a measurement on the target instrument. Fine absorption detail may be misrepresented."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed.",
+       "10 other Beckman hematite spectra exist (e.g. GDS69.a-g size-labelled series, WS161, HS45.3, FE2602); this one was chosen provisionally."
+      ],
+      "details": {
+       "spectral_angle_deg": 36.22030292308543
+      },
+      "resolution_status": "resampled_without_convolution",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     }
+    ],
+    "excluded": [],
+    "caveats": [
+     "Scores rank numerical similarity between spectra over the channels compared. They are not probabilities and do not establish mineral identity.",
+     "A strong numerical match is not a scientifically reliable identification. That requires diagnostic absorption features, geological context and, ideally, independent measurements.",
+     "Reflectance spectra alone do not determine elemental composition.",
+     "Reference spectra are laboratory measurements of prepared samples and are not equivalent to remote or planetary observations.",
+     "Only the supplied reference spectra were compared. A material that is not in the reference set cannot appear as a candidate, and the best-ranked candidate may still be wrong.",
+     "8 reference spectra were supplied; 8 were scored and 0 could not be compared."
+    ]
+   },
+   "comparisons": {
+    "1": {
+     "reference_name": "Kaolinite (KGa-1)",
+     "score": 0.0028062157091067116,
+     "wavelength_range_nm": [
+      401.09998,
+      2496.0000999999997
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "restriction to channels valid in both spectra"
+     ],
+     "arrays_sha256": "f7185469931ba1a52590652f48a6d0f34867da8f44fcf13e2609eb18ad37088c"
+    },
+    "2": {
+     "reference_name": "Montmorillonite (SWy-1)",
+     "score": 0.07100324703208934,
+     "wavelength_range_nm": [
+      401.09998,
+      2496.0000999999997
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "restriction to channels valid in both spectra"
+     ],
+     "arrays_sha256": "06b6635a4ea8b31b86fd31483fa3b821308b52107955dd34df70322bce6173d1"
+    },
+    "3": {
+     "reference_name": "Labradorite (HS17.3B)",
+     "score": 0.1470703429215831,
+     "wavelength_range_nm": [
+      401.09998,
+      2496.0000999999997
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "restriction to channels valid in both spectra"
+     ],
+     "arrays_sha256": "104cdaa78a9662044e2aad27ee4cedecd769737f63e15d5d362fb867bd1baa0f"
+    },
+    "4": {
+     "reference_name": "Enstatite (NMNH128288)",
+     "score": 0.17370157839045886,
+     "wavelength_range_nm": [
+      401.09998,
+      2496.0000999999997
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "restriction to channels valid in both spectra"
+     ],
+     "arrays_sha256": "ba86488a7da516d8e9fefca6d4799af9e6b49d66bc681941b2b7d81ea86bb2c2"
+    },
+    "5": {
+     "reference_name": "Olivine (GDS71.b)",
+     "score": 0.19870655827110978,
+     "wavelength_range_nm": [
+      401.09998,
+      2496.0000999999997
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "restriction to channels valid in both spectra"
+     ],
+     "arrays_sha256": "18531bd624e647c9f68e91a4dff472f20eb57546736e2f2e8fcbcf66e2b3487b"
+    },
+    "6": {
+     "reference_name": "Gypsum (HS333.3B)",
+     "score": 0.2721994586019097,
+     "wavelength_range_nm": [
+      401.09998,
+      2496.0000999999997
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "restriction to channels valid in both spectra"
+     ],
+     "arrays_sha256": "b73597d9ccb7907c76d3cf09f7f627cf8f7fda41a51e9031fa8b421551b75dcf"
+    },
+    "7": {
+     "reference_name": "Jarosite (JR2501)",
+     "score": 0.2894753438863845,
+     "wavelength_range_nm": [
+      401.09998,
+      2496.0000999999997
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "restriction to channels valid in both spectra"
+     ],
+     "arrays_sha256": "833b12d27fd6c8d11a6d434da14844726b6b5d3ce843813bc74898d8995210a4"
+    },
+    "8": {
+     "reference_name": "Hematite (GDS27)",
+     "score": 0.6321635420775672,
+     "wavelength_range_nm": [
+      401.09998,
+      2496.0000999999997
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "restriction to channels valid in both spectra"
+     ],
+     "arrays_sha256": "fe59b53e5745c9b960da7734aa3a89af38721c29e020508558dbc1d5122f19c1"
+    }
+   }
+  },
+  "kaolinite_rmse_range_continuum_max": {
+   "csv": "wavelength_nm,reflectance\r\n400.0,0.5268823758759581\r\n405.0,0.5371968226497666\r\n410.0,0.5481541485214277\r\n415.0,0.55671249026872\r\n420.0,0.5661608824936367\r\n425.0,0.573649630787116\r\n430.0,0.5819735455336318\r\n435.0,0.5894723529840201\r\n440.0,0.5970611148192\r\n445.0,0.6034644799870132\r\n450.0,0.6093160662400001\r\n455.0,0.6140108396\r\n460.0,0.6192214444285243\r\n465.0,0.6241268773366\r\n470.0,0.6295275849636897\r\n475.0,0.63322366419168\r\n480.0,0.6389266279280603\r\n485.0,0.6427382468\r\n490.0,0.6474127292092522\r\n495.0,0.65165126088892\r\n500.0,0.6556021709045091\r\n505.0,0.6587344943492636\r\n510.0,0.6635530330576507\r\n515.0,0.6680364264704247\r\n520.0,0.6715598487416075\r\n525.0,0.6745717588364684\r\n530.0,0.6784137467154672\r\n535.0,0.6820509927621676\r\n540.0,0.6848738676618469\r\n545.0,0.6866370819915799\r\n550.0,0.6898878036499565\r\n555.0,0.691989876605646\r\n560.0,0.6962109700937115\r\n565.0,0.6973021171852118\r\n570.0,0.6989697344356166\r\n575.0,0.7010368280753208\r\n580.0,0.7048496829735647\r\n585.0,0.7049321736178562\r\n590.0,0.707468583206612\r\n595.0,0.709902294199262\r\n600.0,0.7128562153638223\r\n605.0,0.7144787120828016\r\n610.0,0.7163635716637687\r\n615.0,0.7183244123609955\r\n620.0,0.7194968991656792\r\n625.0,0.7210325535885798\r\n630.0,0.7222375725912\r\n635.0,0.7250048643220833\r\n640.0,0.7266843570821239\r\n645.0,0.7284201503079831\r\n650.0,0.7302942641408422\r\n655.0,0.730188600281843\r\n660.0,0.7322655145937188\r\n665.0,0.7338085941701018\r\n670.0,0.7360898296465677\r\n675.0,0.7366405364640863\r\n680.0,0.7390485731778558\r\n685.0,0.7393511702457376\r\n690.0,0.7421042951946721\r\n695.0,0.7432911726497824\r\n700.0,0.7425437703576253\r\n705.0,0.7447590732582988\r\n710.0,0.7463527854529819\r\n715.0,0.7484449277154758\r\n720.0,0.7467126748592028\r\n725.0,0.7512308199626195\r\n730.0,0.7524477347419811\r\n735.0,0.7514454297143658\r\n740.0,0.7514308508643172\r\n745.0,0.7538554480187203\r\n750.0,0.7553616465471942\r\n755.0,0.7555854548965223\r\n760.0,0.757097139151722\r\n765.0,0.7571812148753141\r\n770.0,0.7562878274538327\r\n775.0,0.7578634726736223\r\n780.0,0.7584401070520155\r\n785.0,0.7588998261356\r\n790.0,0.7582378532982869\r\n795.0,0.7579825593867616\r\n800.0,0.7589235388131014\r\n805.0,0.7601619069695681\r\n810.0,0.7601938358141838\r\n815.0,0.762553758654864\r\n820.0,0.7645790225244984\r\n825.0,0.7650856718155479\r\n830.0,0.7653015335205722\r\n835.0,0.7659795298858836\r\n840.0,0.7664510007605134\r\n845.0,0.7659348319815199\r\n850.0,0.7639371419930701\r\n855.0,0.7637409909830426\r\n860.0,0.7641904814372049\r\n865.0,0.7654210055389519\r\n870.0,0.7666515296406988\r\n875.0,0.7654085653333333\r\n880.0,0.7635472366533218\r\n885.0,0.7628276509292881\r\n890.0,0.7638207081830806\r\n895.0,0.7645219773750894\r\n900.0,0.7640561089092209\r\n905.0,0.7639723140667382\r\n910.0,0.7654167755111996\r\n915.0,0.7668039661486961\r\n920.0,0.7679620821486961\r\n925.0,0.7682681422766756\r\n930.0,0.7651661067211201\r\n935.0,0.7633048799996701\r\n940.0,0.7633048199997451\r\n945.0,0.7605450331005973\r\n950.0,0.757628840391079\r\n955.0,0.7568466823464741\r\n960.0,0.754674564426819\r\n965.0,0.7531326764948684\r\n970.0,0.7578182515688918\r\n975.0,0.762413066884943\r\n980.0,0.7684084430429303\r\n985.0,0.7710240851629704\r\n990.0,0.7706894066259826\r\n995.0,0.7704364238092795\r\n1000.0,0.77329364\r\n1005.0,0.7696436066666668\r\n1010.0,0.7720591680000001\r\n1015.0,0.7734449120000001\r\n1020.0,0.7727907970909091\r\n1025.0,0.7720801896\r\n1030.0,0.7727211448000001\r\n1035.0,0.7737953296\r\n1040.0,0.7740670547703754\r\n1045.0,0.7733314467472\r\n1050.0,0.7731508887460801\r\n1055.0,0.77440584433184\r\n1060.0,0.7725728674200001\r\n1065.0,0.77384427598368\r\n1070.0,0.7733710025009101\r\n1075.0,0.7732410824\r\n1080.0,0.7741871480000001\r\n1085.0,0.7740853888000001\r\n1090.0,0.7740775480000001\r\n1095.0,0.7749541736000001\r\n1100.0,0.7740625728000001\r\n1105.0,0.7737598456\r\n1110.0,0.7740078760000001\r\n1115.0,0.7731799328000001\r\n1120.0,0.7742530408000001\r\n1125.0,0.7747359968\r\n1130.0,0.775393552\r\n1135.0,0.7748394136000001\r\n1140.0,0.7745881728\r\n1145.0,0.7749473600000001\r\n1150.0,0.7737598016\r\n1155.0,0.7734657768000001\r\n1160.0,0.7734846608\r\n1165.0,0.7748149106615733\r\n1170.0,0.7746591943227872\r\n1175.0,0.7750262002795201\r\n1180.0,0.7769089260996801\r\n1185.0,0.7765589946138123\r\n1190.0,0.7737083176\r\n1195.0,0.7751240488\r\n1200.0,0.7729616144\r\n1205.0,0.7712874000000001\r\n1210.0,0.772775904\r\n1215.0,0.7701100200000001\r\n1220.0,0.7673605208000001\r\n1225.0,0.7659468872\r\n1230.0,0.7613446216\r\n1235.0,0.7575005248000001\r\n1240.0,0.7575213112000001\r\n1245.0,0.7579456624\r\n1250.0,0.7595179672\r\n1255.0,0.7615673392000001\r\n1260.0,0.7634019928\r\n1265.0,0.7635446904\r\n1270.0,0.7637850030637787\r\n1275.0,0.76210811098608\r\n1280.0,0.75855046728272\r\n1285.0,0.7519403831424\r\n1290.0,0.74707501115968\r\n1295.0,0.74123639600496\r\n1300.0,0.7358677611818073\r\n1305.0,0.7329356767664001\r\n1310.0,0.7266587173358401\r\n1315.0,0.72523662021616\r\n1320.0,0.72154023813232\r\n1325.0,0.7191565057137601\r\n1330.0,0.7150689818963201\r\n1335.0,0.71416409070944\r\n1340.0,0.71482917295808\r\n1345.0,0.7103537343395201\r\n1350.0,0.6988222129944002\r\n1355.0,0.6810517033569601\r\n1360.0,0.67658144427568\r\n1365.0,0.6775698257753601\r\n1370.0,0.6784402481847964\r\n1375.0,0.6672425256000001\r\n1380.0,0.6464778528\r\n1385.0,0.6185217424\r\n1390.0,0.5810792672\r\n1395.0,0.5537471568\r\n1400.0,0.5589904096\r\n1405.0,0.5729200856000001\r\n1410.0,0.5667254752\r\n1415.0,0.545896102054201\r\n1420.0,0.6262357855822396\r\n1425.0,0.6970647676614399\r\n1430.0,0.7181935837936\r\n1435.0,0.72991670229424\r\n1440.0,0.73798509734496\r\n1445.0,0.74279931781216\r\n1450.0,0.74601436130944\r\n1455.0,0.74929552261808\r\n1460.0,0.75399883411488\r\n1465.0,0.7560971722924801\r\n1470.0,0.7567935045745485\r\n1475.0,0.759528616\r\n1480.0,0.760799348\r\n1485.0,0.7611124992\r\n1490.0,0.7616388328000001\r\n1495.0,0.7603566640000001\r\n1500.0,0.760535304\r\n1505.0,0.7646625384000001\r\n1510.0,0.7642648360000001\r\n1515.0,0.7663196208\r\n1520.0,0.7683719648\r\n1525.0,0.7680412128\r\n1530.0,0.7680207379667268\r\n1535.0,0.7701673446267896\r\n1540.0,0.7709249520000001\r\n1545.0,0.770502392\r\n1550.0,0.7681952722898715\r\n1555.0,0.7688359531978467\r\n1560.0,0.7701059093014218\r\n1565.0,0.7692310813742558\r\n1570.0,0.769675923761296\r\n1575.0,0.7690184697142857\r\n1580.0,0.7685553611428572\r\n1585.0,0.7686346022857143\r\n1590.0,0.7707435851428572\r\n1595.0,0.771257188\r\n1600.0,0.7709660965714286\r\n1605.0,0.7703927651428573\r\n1610.0,0.7721932068571429\r\n1615.0,0.7721931263974628\r\n1620.0,0.7702869658922588\r\n1625.0,0.769804241359752\r\n1630.0,0.7686632160000001\r\n1635.0,0.7678370470005572\r\n1640.0,0.768403843669081\r\n1645.0,0.7688527355730286\r\n1650.0,0.7690235678321143\r\n1655.0,0.7689296948674449\r\n1660.0,0.7688379418924873\r\n1665.0,0.7662387712622181\r\n1670.0,0.7637858511457295\r\n1675.0,0.7641813285996641\r\n1680.0,0.7644056541846774\r\n1685.0,0.7646753040000001\r\n1690.0,0.765297424\r\n1695.0,0.764265392\r\n1700.0,0.7621305920000001\r\n1705.0,0.7630321007311409\r\n1710.0,0.7628574837788\r\n1715.0,0.7610685437788001\r\n1720.0,0.7599582294063676\r\n1725.0,0.7586278120000001\r\n1730.0,0.755738272\r\n1735.0,0.7537335190000001\r\n1740.0,0.752318624\r\n1745.0,0.751455934\r\n1750.0,0.751511502\r\n1755.0,0.752944457\r\n1760.0,0.7508600183621296\r\n1765.0,0.7481081874383141\r\n1770.0,0.7462040750411241\r\n1775.0,0.7424953862368\r\n1780.0,0.7375835462368\r\n1785.0,0.7350485136997\r\n1790.0,0.7325787554382002\r\n1795.0,0.7302068454382001\r\n1800.0,0.7278803429225539\r\n1805.0,0.7255652095902401\r\n1810.0,0.7240447215902401\r\n1815.0,0.7225242323794401\r\n1820.0,0.72094320437944\r\n1825.0,0.7193622736576801\r\n1830.0,0.7226451576576802\r\n1835.0,0.72592793281952\r\n1840.0,0.7237689088195199\r\n1845.0,0.721610023108\r\n1850.0,0.726365423108\r\n1855.0,0.73112073063168\r\n1860.0,0.7312523146316801\r\n1865.0,0.7313838287623524\r\n1870.0,0.7280219463811762\r\n1875.0,0.724660064\r\n1880.0,0.71959758\r\n1885.0,0.7145350960000001\r\n1890.0,0.7101818560000001\r\n1895.0,0.705828616\r\n1900.0,0.70190134\r\n1905.0,0.6979740640000001\r\n1910.0,0.692764976\r\n1915.0,0.687555888\r\n1920.0,0.687439896\r\n1925.0,0.687323904\r\n1930.0,0.6874409691706518\r\n1935.0,0.68755799557248\r\n1940.0,0.68573661957248\r\n1945.0,0.68391531784944\r\n1950.0,0.6858077898494401\r\n1955.0,0.6877002353968801\r\n1960.0,0.68827007939688\r\n1965.0,0.6888399334713053\r\n1970.0,0.6899134987356527\r\n1975.0,0.6909870640000001\r\n1980.0,0.6893218760000001\r\n1985.0,0.6876566880000001\r\n1990.0,0.687569928\r\n1995.0,0.687483168\r\n2000.0,0.6862117647140329\r\n2005.0,0.6849403614280658\r\n2010.0,0.6841920269664801\r\n2015.0,0.68344370296648\r\n2020.0,0.6807701414720001\r\n2025.0,0.6780965414720002\r\n2030.0,0.6758173695832801\r\n2035.0,0.67353820558328\r\n2040.0,0.6710737012901601\r\n2045.0,0.6686091932901602\r\n2050.0,0.6665573050376001\r\n2055.0,0.6645054250376001\r\n2060.0,0.65926922072536\r\n2065.0,0.6540329527253599\r\n2070.0,0.6490694776346962\r\n2075.0,0.6441060080000001\r\n2080.0,0.638120892\r\n2085.0,0.632135776\r\n2090.0,0.628037504\r\n2095.0,0.6239392320000001\r\n2100.0,0.6219614520000001\r\n2105.0,0.619983672\r\n2110.0,0.608694768\r\n2115.0,0.5974058640000001\r\n2120.0,0.59394188\r\n2125.0,0.590477896\r\n2130.0,0.579688288\r\n2135.0,0.5688986800000001\r\n2140.0,0.541224076\r\n2145.0,0.513549472\r\n2150.0,0.48413164799999997\r\n2155.0,0.454713824\r\n2160.0,0.44463346000000004\r\n2165.0,0.43455309599999997\r\n2170.0,0.439884136\r\n2175.0,0.445215176\r\n2180.0,0.44393053915363156\r\n2185.0,0.4426457677632005\r\n2190.0,0.4346339277632001\r\n2195.0,0.42662168233840875\r\n2200.0,0.39833860283079564\r\n2205.0,0.3700555233231826\r\n2210.0,0.40040285801279896\r\n2215.0,0.4307525380128004\r\n2220.0,0.4757518860019815\r\n2225.0,0.5207518200013224\r\n2230.0,0.5268304584428001\r\n2235.0,0.5329083184427998\r\n2240.0,0.5303961302472\r\n2245.0,0.5278837702471999\r\n2250.0,0.52714172684016\r\n2255.0,0.52639971884016\r\n2260.0,0.52267272654104\r\n2265.0,0.5189456745410398\r\n2270.0,0.5116801053128\r\n2275.0,0.5044144653128003\r\n2280.0,0.4994296116961602\r\n2285.0,0.49444480369616023\r\n2290.0,0.48575099387768034\r\n2295.0,0.47705710987768035\r\n2300.0,0.4730848394435201\r\n2305.0,0.4691126634435201\r\n2310.0,0.45972678371976\r\n2315.0,0.4503407957197596\r\n2320.0,0.4504055033510335\r\n2325.0,0.45047040000000005\r\n2330.0,0.453598212\r\n2335.0,0.45672602400000006\r\n2340.0,0.451687836\r\n2345.0,0.446649648\r\n2350.0,0.43934009199999996\r\n2355.0,0.432030536\r\n2360.0,0.432330992\r\n2365.0,0.432631448\r\n2370.0,0.42371902800000005\r\n2375.0,0.4148066080000001\r\n2380.0,0.41121258623616574\r\n2385.0,0.40761856447233147\r\n2390.0,0.4111858002056543\r\n2395.0,0.4165431265295638\r\n2400.0,0.42190045285347333\r\n2405.0,0.421107551454797\r\n2410.0,0.4203145270491058\r\n2415.0,0.41952150264341476\r\n2420.0,0.4165086544410616\r\n2425.0,0.4101660705437157\r\n2430.0,0.4038234866463697\r\n2435.0,0.39748090274902365\r\n2440.0,0.39113831885167766\r\n2445.0,0.3862906397222152\r\n2450.0,0.3814429904914461\r\n2455.0,0.37659534126067695\r\n2460.0,0.3717476920299078\r\n2465.0,0.3669000427991387\r\n2470.0,0.36237529528024015\r\n2475.0,0.3579312832802401\r\n2480.0,0.35348727128024005\r\n2485.0,0.34904325928023994\r\n2490.0,0.3445992472802399\r\n2495.0,0.34015523528023983\r\n2500.0,0.33765251626002657\r\n",
+   "file_name": null,
+   "wavelength_unit": "nm",
+   "reflectance_scale": "fraction",
+   "resampling_consent": true,
+   "config": {
+    "method": "rmse",
+    "wavelength_range_nm": [
+     500.0,
+     2400.0
+    ],
+    "continuum_removal": true,
+    "normalisation": "max"
+   },
+   "result_key": "07105df0d0fd3c00108910db2a01c7e4bae456078ead954deeca8b96dfb6f41f",
+   "resampled": true,
+   "n_references": 8,
+   "unknown_sha256": "eb0009554ccaf0b671d48e431f6c192bee7457cbc21337c1e85e82de82dc5d76",
+   "unknown_operations": [
+    "no unit conversion (input already in nm and reflectance fraction)",
+    "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+    "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)"
+   ],
+   "report": {
+    "unknown_name": "uploaded spectrum",
+    "status": "candidates_ranked",
+    "method": "rmse",
+    "method_label": "Root mean square error (RMSE)",
+    "score_name": "rmse",
+    "score_kind": "error",
+    "lower_is_better": true,
+    "config": {
+     "method": "rmse",
+     "wavelength_range_nm": [
+      500.0,
+      2400.0
+     ],
+     "continuum_removal": true,
+     "normalisation": "max",
+     "min_channels": 30,
+     "min_span_nm": 100.0
+    },
+    "candidates": [
+     {
+      "rank": 1,
+      "reference_name": "Kaolinite (KGa-1)",
+      "mineral_name": "Kaolinite",
+      "catalogue_key": "kaolinite_kga1",
+      "sample_id": "KGa-1",
+      "spectrometer_code": "BECKb",
+      "instrument_family": "BECK",
+      "method": "rmse",
+      "method_label": "Root mean square error (RMSE)",
+      "score_name": "rmse",
+      "score": 0.002889724676646092,
+      "score_kind": "error",
+      "score_units": "reflectance (after preprocessing)",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.05035731407275348,
+      "n_channels": 366,
+      "wavelength_range_nm": [
+       501.29998,
+       2385.9999
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "wavelength range 500-2400 nm",
+       "restriction to channels valid in both spectra",
+       "continuum removal (upper convex hull)",
+       "normalisation by max"
+      ],
+      "unknown_operations": [
+       "no unit conversion (input already in nm and reflectance fraction)",
+       "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)",
+       "wavelength-range selection: 500-2400 nm (366 valid channels kept)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 366 valid channels (501.3-2386.0 nm, 33 hull points)",
+       "normalisation: divided by max valid reflectance (1)"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 2 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "wavelength-range selection: 500-2400 nm (366 valid channels kept)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 366 valid channels (501.3-2386.0 nm, 29 hull points)",
+       "normalisation: divided by max valid reflectance (1)"
+      ],
+      "warnings": [
+       "'uploaded spectrum' was resampled by linear interpolation without instrument-response convolution. Sharing wavelength centres does not give the two spectra equivalent spectral resolution; narrow absorption features may differ for instrumental reasons.",
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed.",
+       "'uploaded spectrum' was linearly interpolated onto USGS Beckman grid (480 channels). This is NOT an instrument-response (bandpass) convolution: the result keeps the source instrument's resolution, not that of the target grid, and is not equivalent to a measurement on the target instrument. Fine absorption detail may be misrepresented."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Filename labels are reproduced verbatim; their meaning is not defined in the ASCII archive and is not interpreted here.",
+       "'(wxl)' must NOT be read as a crystallinity statement; the archive does not define it.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed."
+      ],
+      "details": {},
+      "resolution_status": "resampled_without_convolution",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 2,
+      "reference_name": "Montmorillonite (SWy-1)",
+      "mineral_name": "Montmorillonite",
+      "catalogue_key": "montmorillonite_swy1",
+      "sample_id": "SWy-1",
+      "spectrometer_code": "BECKb",
+      "instrument_family": "BECK",
+      "method": "rmse",
+      "method_label": "Root mean square error (RMSE)",
+      "score_name": "rmse",
+      "score": 0.05324703874939957,
+      "score_kind": "error",
+      "score_units": "reflectance (after preprocessing)",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.03974295344421842,
+      "n_channels": 366,
+      "wavelength_range_nm": [
+       501.29998,
+       2385.9999
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "wavelength range 500-2400 nm",
+       "restriction to channels valid in both spectra",
+       "continuum removal (upper convex hull)",
+       "normalisation by max"
+      ],
+      "unknown_operations": [
+       "no unit conversion (input already in nm and reflectance fraction)",
+       "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)",
+       "wavelength-range selection: 500-2400 nm (366 valid channels kept)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 366 valid channels (501.3-2386.0 nm, 33 hull points)",
+       "normalisation: divided by max valid reflectance (1)"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 2 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "wavelength-range selection: 500-2400 nm (366 valid channels kept)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 366 valid channels (501.3-2386.0 nm, 18 hull points)",
+       "normalisation: divided by max valid reflectance (1)"
+      ],
+      "warnings": [
+       "'uploaded spectrum' was resampled by linear interpolation without instrument-response convolution. Sharing wavelength centres does not give the two spectra equivalent spectral resolution; narrow absorption features may differ for instrumental reasons.",
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed.",
+       "'uploaded spectrum' was linearly interpolated onto USGS Beckman grid (480 channels). This is NOT an instrument-response (bandpass) convolution: the result keeps the source instrument's resolution, not that of the target grid, and is not equivalent to a measurement on the target instrument. Fine absorption detail may be misrepresented."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "NOT representative of Martian Fe/Mg smectites. Montmorillonite is an Al-rich smectite species; Fe/Mg smectites such as nontronite and saponite are different minerals. This entry is a montmorillonite reference only.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed."
+      ],
+      "details": {},
+      "resolution_status": "resampled_without_convolution",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 3,
+      "reference_name": "Labradorite (HS17.3B)",
+      "mineral_name": "Labradorite",
+      "catalogue_key": "labradorite_hs17_3b",
+      "sample_id": "HS17.3B",
+      "spectrometer_code": "BECKc",
+      "instrument_family": "BECK",
+      "method": "rmse",
+      "method_label": "Root mean square error (RMSE)",
+      "score_name": "rmse",
+      "score": 0.09298999219361799,
+      "score_kind": "error",
+      "score_units": "reflectance (after preprocessing)",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.012417904854649095,
+      "n_channels": 365,
+      "wavelength_range_nm": [
+       501.29998,
+       2385.9999
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "wavelength range 500-2400 nm",
+       "restriction to channels valid in both spectra",
+       "continuum removal (upper convex hull)",
+       "normalisation by max"
+      ],
+      "unknown_operations": [
+       "no unit conversion (input already in nm and reflectance fraction)",
+       "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)",
+       "wavelength-range selection: 500-2400 nm (366 valid channels kept)",
+       "channel exclusion (not valid in both spectra): 1 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 365 valid channels (501.3-2386.0 nm, 33 hull points)",
+       "normalisation: divided by max valid reflectance (1)"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 3 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "wavelength-range selection: 500-2400 nm (365 valid channels kept)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 365 valid channels (501.3-2386.0 nm, 9 hull points)",
+       "normalisation: divided by max valid reflectance (1)"
+      ],
+      "warnings": [
+       "'uploaded spectrum' was resampled by linear interpolation without instrument-response convolution. Sharing wavelength centres does not give the two spectra equivalent spectral resolution; narrow absorption features may differ for instrumental reasons.",
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed.",
+       "'uploaded spectrum' was linearly interpolated onto USGS Beckman grid (480 channels). This is NOT an instrument-response (bandpass) convolution: the result keeps the source instrument's resolution, not that of the target grid, and is not equivalent to a measurement on the target instrument. Fine absorption detail may be misrepresented."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed.",
+       "This is the only Beckman labradorite. It has one deleted channel at 0.843 um in addition to two at the short-wavelength end.",
+       "Plagioclase generally shows few strong VNIR absorptions, so this entry may be of limited use for VNIR discrimination (general expectation; not tested on this spectrum)."
+      ],
+      "details": {},
+      "resolution_status": "resampled_without_convolution",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 4,
+      "reference_name": "Enstatite (NMNH128288)",
+      "mineral_name": "Enstatite",
+      "catalogue_key": "enstatite_nmnh128288",
+      "sample_id": "NMNH128288",
+      "spectrometer_code": "BECKc",
+      "instrument_family": "BECK",
+      "method": "rmse",
+      "method_label": "Root mean square error (RMSE)",
+      "score_name": "rmse",
+      "score": 0.10540789704826709,
+      "score_kind": "error",
+      "score_units": "reflectance (after preprocessing)",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.014360088186238101,
+      "n_channels": 366,
+      "wavelength_range_nm": [
+       501.29998,
+       2385.9999
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "wavelength range 500-2400 nm",
+       "restriction to channels valid in both spectra",
+       "continuum removal (upper convex hull)",
+       "normalisation by max"
+      ],
+      "unknown_operations": [
+       "no unit conversion (input already in nm and reflectance fraction)",
+       "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)",
+       "wavelength-range selection: 500-2400 nm (366 valid channels kept)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 366 valid channels (501.3-2386.0 nm, 33 hull points)",
+       "normalisation: divided by max valid reflectance (1)"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 5 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "wavelength-range selection: 500-2400 nm (366 valid channels kept)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 366 valid channels (501.3-2386.0 nm, 20 hull points)",
+       "normalisation: divided by max valid reflectance (1)"
+      ],
+      "warnings": [
+       "'uploaded spectrum' was resampled by linear interpolation without instrument-response convolution. Sharing wavelength centres does not give the two spectra equivalent spectral resolution; narrow absorption features may differ for instrumental reasons.",
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed.",
+       "'uploaded spectrum' was linearly interpolated onto USGS Beckman grid (480 channels). This is NOT an instrument-response (bandpass) convolution: the result keeps the source instrument's resolution, not that of the target grid, and is not equivalent to a measurement on the target instrument. Fine absorption detail may be misrepresented."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed.",
+       "UNRESOLVED: whether an Fe-bearing orthopyroxene (Bronzite HS9.3B, BECKc, Record 2033; Hypersthene NMNHC2368, BECKb, Record 5268; or the Hypersthene PYX02.a-h BECKc series) is a better Mars-relevant reference cannot be decided from this archive, which carries no compositions. This enstatite is the only Beckman enstatite."
+      ],
+      "details": {},
+      "resolution_status": "resampled_without_convolution",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 5,
+      "reference_name": "Jarosite (JR2501)",
+      "mineral_name": "Jarosite",
+      "catalogue_key": "jarosite_jr2501",
+      "sample_id": "JR2501",
+      "spectrometer_code": "BECKb",
+      "instrument_family": "BECK",
+      "method": "rmse",
+      "method_label": "Root mean square error (RMSE)",
+      "score_name": "rmse",
+      "score": 0.11976798523450519,
+      "score_kind": "error",
+      "score_units": "reflectance (after preprocessing)",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.015976759454063433,
+      "n_channels": 366,
+      "wavelength_range_nm": [
+       501.29998,
+       2385.9999
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "wavelength range 500-2400 nm",
+       "restriction to channels valid in both spectra",
+       "continuum removal (upper convex hull)",
+       "normalisation by max"
+      ],
+      "unknown_operations": [
+       "no unit conversion (input already in nm and reflectance fraction)",
+       "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)",
+       "wavelength-range selection: 500-2400 nm (366 valid channels kept)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 366 valid channels (501.3-2386.0 nm, 33 hull points)",
+       "normalisation: divided by max valid reflectance (1)"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 1 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "wavelength-range selection: 500-2400 nm (366 valid channels kept)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 366 valid channels (501.3-2386.0 nm, 23 hull points)",
+       "normalisation: divided by max valid reflectance (1)"
+      ],
+      "warnings": [
+       "'uploaded spectrum' was resampled by linear interpolation without instrument-response convolution. Sharing wavelength centres does not give the two spectra equivalent spectral resolution; narrow absorption features may differ for instrumental reasons.",
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed.",
+       "'uploaded spectrum' was linearly interpolated onto USGS Beckman grid (480 channels). This is NOT an instrument-response (bandpass) convolution: the result keeps the source instrument's resolution, not that of the target grid, and is not equivalent to a measurement on the target instrument. Fine absorption detail may be misrepresented."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Filename labels are reproduced verbatim; their meaning is not defined in the ASCII archive and is not interpreted here.",
+       "NATURAL/SYNTHETIC ORIGIN IS UNKNOWN. Do not describe this sample as natural. Four other Beckman jarosite spectra (GDS98, GDS99, GDS100, GDS101) are labelled 'Syn'; this one is not, which does not establish that it is natural.",
+       "Chosen provisionally; GDS99 'K_200C_Syn' (BECKa) was the earlier candidate."
+      ],
+      "details": {},
+      "resolution_status": "resampled_without_convolution",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 6,
+      "reference_name": "Olivine (GDS71.b)",
+      "mineral_name": "Olivine",
+      "catalogue_key": "olivine_gds71b",
+      "sample_id": "GDS71.b",
+      "spectrometer_code": "BECKb",
+      "instrument_family": "BECK",
+      "method": "rmse",
+      "method_label": "Root mean square error (RMSE)",
+      "score_name": "rmse",
+      "score": 0.13574474468856862,
+      "score_kind": "error",
+      "score_units": "reflectance (after preprocessing)",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.042812636348979166,
+      "n_channels": 366,
+      "wavelength_range_nm": [
+       501.29998,
+       2385.9999
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "wavelength range 500-2400 nm",
+       "restriction to channels valid in both spectra",
+       "continuum removal (upper convex hull)",
+       "normalisation by max"
+      ],
+      "unknown_operations": [
+       "no unit conversion (input already in nm and reflectance fraction)",
+       "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)",
+       "wavelength-range selection: 500-2400 nm (366 valid channels kept)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 366 valid channels (501.3-2386.0 nm, 33 hull points)",
+       "normalisation: divided by max valid reflectance (1)"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 13 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "wavelength-range selection: 500-2400 nm (366 valid channels kept)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 366 valid channels (501.3-2386.0 nm, 12 hull points)",
+       "normalisation: divided by max valid reflectance (1)"
+      ],
+      "warnings": [
+       "'uploaded spectrum' was resampled by linear interpolation without instrument-response convolution. Sharing wavelength centres does not give the two spectra equivalent spectral resolution; narrow absorption features may differ for instrumental reasons.",
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed.",
+       "'uploaded spectrum' was linearly interpolated onto USGS Beckman grid (480 channels). This is NOT an instrument-response (bandpass) convolution: the result keeps the source instrument's resolution, not that of the target grid, and is not equivalent to a measurement on the target instrument. Fine absorption detail may be misrepresented."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Filename labels are reproduced verbatim; their meaning is not defined in the ASCII archive and is not interpreted here.",
+       "'Fo91' is a label in the filename/title; the composition measurement behind it is not part of this archive.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed.",
+       "This sample has 13 deleted channels (3 near 0.21-0.22 um, 10 at 2.688-2.976 um), more than most catalogue entries.",
+       "GDS71.a (Fo91, '65um') is the sibling Beckman spectrum; GDS70.a-d are labelled Fo89, not Fo91."
+      ],
+      "details": {},
+      "resolution_status": "resampled_without_convolution",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 7,
+      "reference_name": "Gypsum (HS333.3B)",
+      "mineral_name": "Gypsum",
+      "catalogue_key": "gypsum_hs333_3b",
+      "sample_id": "HS333.3B",
+      "spectrometer_code": "BECKa",
+      "instrument_family": "BECK",
+      "method": "rmse",
+      "method_label": "Root mean square error (RMSE)",
+      "score_name": "rmse",
+      "score": 0.17855738103754779,
+      "score_kind": "error",
+      "score_units": "reflectance (after preprocessing)",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.05382139934814775,
+      "n_channels": 365,
+      "wavelength_range_nm": [
+       501.29998,
+       2385.9999
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "wavelength range 500-2400 nm",
+       "restriction to channels valid in both spectra",
+       "continuum removal (upper convex hull)",
+       "normalisation by max"
+      ],
+      "unknown_operations": [
+       "no unit conversion (input already in nm and reflectance fraction)",
+       "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)",
+       "wavelength-range selection: 500-2400 nm (366 valid channels kept)",
+       "channel exclusion (not valid in both spectra): 1 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 365 valid channels (501.3-2386.0 nm, 33 hull points)",
+       "normalisation: divided by max valid reflectance (1)"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 3 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "wavelength-range selection: 500-2400 nm (365 valid channels kept)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 365 valid channels (501.3-2386.0 nm, 18 hull points)",
+       "normalisation: divided by max valid reflectance (1)"
+      ],
+      "warnings": [
+       "'uploaded spectrum' was resampled by linear interpolation without instrument-response convolution. Sharing wavelength centres does not give the two spectra equivalent spectral resolution; narrow absorption features may differ for instrumental reasons.",
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed.",
+       "'uploaded spectrum' was linearly interpolated onto USGS Beckman grid (480 channels). This is NOT an instrument-response (bandpass) convolution: the result keeps the source instrument's resolution, not that of the target grid, and is not equivalent to a measurement on the target instrument. Fine absorption detail may be misrepresented."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Filename labels are reproduced verbatim; their meaning is not defined in the ASCII archive and is not interpreted here.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed.",
+       "SU2202 (BECKa) is the only other Beckman gypsum. HS333.3B was chosen provisionally because the same sample also appears in the ASD and Nicolet files (not used here)."
+      ],
+      "details": {},
+      "resolution_status": "resampled_without_convolution",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 8,
+      "reference_name": "Hematite (GDS27)",
+      "mineral_name": "Hematite",
+      "catalogue_key": "hematite_gds27",
+      "sample_id": "GDS27",
+      "spectrometer_code": "BECKa",
+      "instrument_family": "BECK",
+      "method": "rmse",
+      "method_label": "Root mean square error (RMSE)",
+      "score_name": "rmse",
+      "score": 0.23237878038569554,
+      "score_kind": "error",
+      "score_units": "reflectance (after preprocessing)",
+      "lower_is_better": true,
+      "score_gap_to_next": null,
+      "n_channels": 366,
+      "wavelength_range_nm": [
+       501.29998,
+       2385.9999
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "wavelength range 500-2400 nm",
+       "restriction to channels valid in both spectra",
+       "continuum removal (upper convex hull)",
+       "normalisation by max"
+      ],
+      "unknown_operations": [
+       "no unit conversion (input already in nm and reflectance fraction)",
+       "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)",
+       "wavelength-range selection: 500-2400 nm (366 valid channels kept)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 366 valid channels (501.3-2386.0 nm, 33 hull points)",
+       "normalisation: divided by max valid reflectance (1)"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 6 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "wavelength-range selection: 500-2400 nm (366 valid channels kept)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 366 valid channels (501.3-2386.0 nm, 23 hull points)",
+       "normalisation: divided by max valid reflectance (1)"
+      ],
+      "warnings": [
+       "'uploaded spectrum' was resampled by linear interpolation without instrument-response convolution. Sharing wavelength centres does not give the two spectra equivalent spectral resolution; narrow absorption features may differ for instrumental reasons.",
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed.",
+       "'uploaded spectrum' was linearly interpolated onto USGS Beckman grid (480 channels). This is NOT an instrument-response (bandpass) convolution: the result keeps the source instrument's resolution, not that of the target grid, and is not equivalent to a measurement on the target instrument. Fine absorption detail may be misrepresented."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed.",
+       "10 other Beckman hematite spectra exist (e.g. GDS69.a-g size-labelled series, WS161, HS45.3, FE2602); this one was chosen provisionally."
+      ],
+      "details": {},
+      "resolution_status": "resampled_without_convolution",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     }
+    ],
+    "excluded": [],
+    "caveats": [
+     "Scores rank numerical similarity between spectra over the channels compared. They are not probabilities and do not establish mineral identity.",
+     "A strong numerical match is not a scientifically reliable identification. That requires diagnostic absorption features, geological context and, ideally, independent measurements.",
+     "Reflectance spectra alone do not determine elemental composition.",
+     "Reference spectra are laboratory measurements of prepared samples and are not equivalent to remote or planetary observations.",
+     "Only the supplied reference spectra were compared. A material that is not in the reference set cannot appear as a candidate, and the best-ranked candidate may still be wrong.",
+     "8 reference spectra were supplied; 8 were scored and 0 could not be compared."
+    ]
+   },
+   "comparisons": {
+    "1": {
+     "reference_name": "Kaolinite (KGa-1)",
+     "score": 0.002889724676646092,
+     "wavelength_range_nm": [
+      501.29998,
+      2385.9999
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "wavelength range 500-2400 nm",
+      "restriction to channels valid in both spectra",
+      "continuum removal (upper convex hull)",
+      "normalisation by max"
+     ],
+     "arrays_sha256": "4f95463e82c45666eff3552bbbe2b066e76375c88b4b5d501a515dd498e4b8f6"
+    },
+    "2": {
+     "reference_name": "Montmorillonite (SWy-1)",
+     "score": 0.05324703874939957,
+     "wavelength_range_nm": [
+      501.29998,
+      2385.9999
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "wavelength range 500-2400 nm",
+      "restriction to channels valid in both spectra",
+      "continuum removal (upper convex hull)",
+      "normalisation by max"
+     ],
+     "arrays_sha256": "1cd4336f91bb4e45733f9bbd61acd2488b61f25da9cf0bdafb29853f4dd13301"
+    },
+    "3": {
+     "reference_name": "Labradorite (HS17.3B)",
+     "score": 0.09298999219361799,
+     "wavelength_range_nm": [
+      501.29998,
+      2385.9999
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "wavelength range 500-2400 nm",
+      "restriction to channels valid in both spectra",
+      "continuum removal (upper convex hull)",
+      "normalisation by max"
+     ],
+     "arrays_sha256": "89fe57975e27c4856feb87a21a7315041fcf08e4aa8ca6825188c1144960cd4a"
+    },
+    "4": {
+     "reference_name": "Enstatite (NMNH128288)",
+     "score": 0.10540789704826709,
+     "wavelength_range_nm": [
+      501.29998,
+      2385.9999
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "wavelength range 500-2400 nm",
+      "restriction to channels valid in both spectra",
+      "continuum removal (upper convex hull)",
+      "normalisation by max"
+     ],
+     "arrays_sha256": "17eaa6e02b8af5d5205b9ebcc7cb12ccc91effeda82ff5f38c7ed8f5151f82e4"
+    },
+    "5": {
+     "reference_name": "Jarosite (JR2501)",
+     "score": 0.11976798523450519,
+     "wavelength_range_nm": [
+      501.29998,
+      2385.9999
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "wavelength range 500-2400 nm",
+      "restriction to channels valid in both spectra",
+      "continuum removal (upper convex hull)",
+      "normalisation by max"
+     ],
+     "arrays_sha256": "96fd78e238af140f80efc2ba0d65ab3d8a96f28253cbdc77d7cad77998ec840f"
+    },
+    "6": {
+     "reference_name": "Olivine (GDS71.b)",
+     "score": 0.13574474468856862,
+     "wavelength_range_nm": [
+      501.29998,
+      2385.9999
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "wavelength range 500-2400 nm",
+      "restriction to channels valid in both spectra",
+      "continuum removal (upper convex hull)",
+      "normalisation by max"
+     ],
+     "arrays_sha256": "bea0fcece130c341c9f93692508abe4d7fee2d54d5694f9e7fca9232c1527bfd"
+    },
+    "7": {
+     "reference_name": "Gypsum (HS333.3B)",
+     "score": 0.17855738103754779,
+     "wavelength_range_nm": [
+      501.29998,
+      2385.9999
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "wavelength range 500-2400 nm",
+      "restriction to channels valid in both spectra",
+      "continuum removal (upper convex hull)",
+      "normalisation by max"
+     ],
+     "arrays_sha256": "3fb75932eacbdf66d413854daf3b070c1001e91f513770016d1d3cb1f67a065c"
+    },
+    "8": {
+     "reference_name": "Hematite (GDS27)",
+     "score": 0.23237878038569554,
+     "wavelength_range_nm": [
+      501.29998,
+      2385.9999
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "wavelength range 500-2400 nm",
+      "restriction to channels valid in both spectra",
+      "continuum removal (upper convex hull)",
+      "normalisation by max"
+     ],
+     "arrays_sha256": "6516a5e4fbbbec2cb2e080b7cf8a8ed3611dda3cdf6322bf2a2ea9d3d5f14033"
+    }
+   }
+  },
+  "kaolinite_um_percent_sam_continuum": {
+   "csv": "wavelength_nm,reflectance\r\n0.4,52.68823758759581\r\n0.405,53.71968226497666\r\n0.41,54.81541485214277\r\n0.415,55.671249026872005\r\n0.42,56.61608824936367\r\n0.425,57.3649630787116\r\n0.43,58.197354553363176\r\n0.435,58.94723529840201\r\n0.44,59.70611148192\r\n0.445,60.34644799870132\r\n0.45,60.93160662400001\r\n0.455,61.40108396\r\n0.46,61.922144442852435\r\n0.465,62.41268773366\r\n0.47,62.952758496368965\r\n0.475,63.322366419168\r\n0.48,63.892662792806036\r\n0.485,64.27382468\r\n0.49,64.74127292092521\r\n0.495,65.165126088892\r\n0.5,65.5602170904509\r\n0.505,65.87344943492636\r\n0.51,66.35530330576506\r\n0.515,66.80364264704247\r\n0.52,67.15598487416075\r\n0.525,67.45717588364684\r\n0.53,67.84137467154672\r\n0.535,68.20509927621676\r\n0.54,68.48738676618468\r\n0.545,68.663708199158\r\n0.55,68.98878036499565\r\n0.555,69.1989876605646\r\n0.56,69.62109700937114\r\n0.565,69.73021171852119\r\n0.57,69.89697344356166\r\n0.575,70.10368280753208\r\n0.58,70.48496829735646\r\n0.585,70.49321736178563\r\n0.59,70.7468583206612\r\n0.595,70.9902294199262\r\n0.6,71.28562153638222\r\n0.605,71.44787120828016\r\n0.61,71.63635716637687\r\n0.615,71.83244123609956\r\n0.62,71.94968991656792\r\n0.625,72.10325535885798\r\n0.63,72.22375725912\r\n0.635,72.50048643220833\r\n0.64,72.66843570821239\r\n0.645,72.84201503079831\r\n0.65,73.02942641408421\r\n0.655,73.01886002818429\r\n0.66,73.22655145937188\r\n0.665,73.38085941701019\r\n0.67,73.60898296465676\r\n0.675,73.66405364640863\r\n0.68,73.90485731778557\r\n0.685,73.93511702457376\r\n0.69,74.21042951946721\r\n0.695,74.32911726497824\r\n0.7,74.25437703576253\r\n0.705,74.47590732582988\r\n0.71,74.63527854529819\r\n0.715,74.84449277154758\r\n0.72,74.67126748592028\r\n0.725,75.12308199626196\r\n0.73,75.24477347419811\r\n0.735,75.14454297143658\r\n0.74,75.14308508643171\r\n0.745,75.38554480187203\r\n0.75,75.53616465471941\r\n0.755,75.55854548965223\r\n0.76,75.7097139151722\r\n0.765,75.7181214875314\r\n0.77,75.62878274538328\r\n0.775,75.78634726736223\r\n0.78,75.84401070520155\r\n0.785,75.88998261356001\r\n0.79,75.82378532982868\r\n0.795,75.79825593867616\r\n0.8,75.89235388131014\r\n0.805,76.01619069695681\r\n0.81,76.01938358141838\r\n0.815,76.2553758654864\r\n0.82,76.45790225244984\r\n0.825,76.50856718155478\r\n0.83,76.53015335205721\r\n0.835,76.59795298858836\r\n0.84,76.64510007605134\r\n0.845,76.59348319815199\r\n0.85,76.393714199307\r\n0.855,76.37409909830426\r\n0.86,76.41904814372049\r\n0.865,76.54210055389518\r\n0.87,76.66515296406988\r\n0.875,76.54085653333334\r\n0.88,76.35472366533219\r\n0.885,76.28276509292881\r\n0.89,76.38207081830805\r\n0.895,76.45219773750894\r\n0.9,76.40561089092209\r\n0.905,76.39723140667381\r\n0.91,76.54167755111996\r\n0.915,76.68039661486961\r\n0.92,76.79620821486961\r\n0.925,76.82681422766755\r\n0.93,76.51661067211201\r\n0.935,76.330487999967\r\n0.94,76.33048199997451\r\n0.945,76.05450331005973\r\n0.95,75.7628840391079\r\n0.955,75.68466823464742\r\n0.96,75.46745644268191\r\n0.965,75.31326764948683\r\n0.97,75.78182515688918\r\n0.975,76.2413066884943\r\n0.98,76.84084430429303\r\n0.985,77.10240851629703\r\n0.99,77.06894066259827\r\n0.995,77.04364238092795\r\n1.0,77.329364\r\n1.005,76.96436066666668\r\n1.01,77.20591680000001\r\n1.015,77.34449120000001\r\n1.02,77.27907970909091\r\n1.025,77.20801896\r\n1.03,77.27211448000001\r\n1.035,77.37953295999999\r\n1.04,77.40670547703755\r\n1.045,77.33314467472\r\n1.05,77.31508887460801\r\n1.055,77.440584433184\r\n1.06,77.257286742\r\n1.065,77.384427598368\r\n1.07,77.33710025009101\r\n1.075,77.32410824\r\n1.08,77.4187148\r\n1.085,77.40853888000001\r\n1.09,77.4077548\r\n1.095,77.49541736\r\n1.1,77.40625728\r\n1.105,77.37598456\r\n1.11,77.40078760000002\r\n1.115,77.31799328000001\r\n1.12,77.42530408000002\r\n1.125,77.47359968\r\n1.13,77.5393552\r\n1.135,77.48394136\r\n1.14,77.45881728\r\n1.145,77.494736\r\n1.15,77.37598016\r\n1.155,77.34657768000001\r\n1.16,77.34846608\r\n1.165,77.48149106615733\r\n1.17,77.46591943227872\r\n1.175,77.502620027952\r\n1.18,77.690892609968\r\n1.185,77.65589946138122\r\n1.19,77.37083176\r\n1.195,77.51240487999999\r\n1.2,77.29616144\r\n1.205,77.12874000000001\r\n1.21,77.2775904\r\n1.215,77.011002\r\n1.22,76.73605208000001\r\n1.225,76.59468872000001\r\n1.23,76.13446216\r\n1.235,75.75005248000001\r\n1.24,75.75213112000002\r\n1.245,75.79456624000001\r\n1.25,75.95179672\r\n1.255,76.15673392000001\r\n1.26,76.34019928\r\n1.265,76.35446904\r\n1.27,76.37850030637787\r\n1.275,76.210811098608\r\n1.28,75.855046728272\r\n1.285,75.19403831424\r\n1.29,74.707501115968\r\n1.295,74.123639600496\r\n1.3,73.58677611818074\r\n1.305,73.29356767664001\r\n1.31,72.66587173358401\r\n1.315,72.52366202161599\r\n1.32,72.154023813232\r\n1.325,71.915650571376\r\n1.33,71.50689818963201\r\n1.335,71.416409070944\r\n1.34,71.48291729580801\r\n1.345,71.035373433952\r\n1.35,69.88222129944002\r\n1.355,68.105170335696\r\n1.36,67.658144427568\r\n1.365,67.75698257753601\r\n1.37,67.84402481847964\r\n1.375,66.72425256000001\r\n1.38,64.64778528000001\r\n1.385,61.852174240000004\r\n1.39,58.10792672\r\n1.395,55.374715679999994\r\n1.4,55.89904096\r\n1.405,57.292008560000006\r\n1.41,56.67254752\r\n1.415,54.5896102054201\r\n1.42,62.623578558223954\r\n1.425,69.706476766144\r\n1.43,71.81935837936\r\n1.435,72.991670229424\r\n1.44,73.798509734496\r\n1.445,74.279931781216\r\n1.45,74.601436130944\r\n1.455,74.929552261808\r\n1.46,75.399883411488\r\n1.465,75.609717229248\r\n1.47,75.67935045745486\r\n1.475,75.9528616\r\n1.48,76.0799348\r\n1.485,76.11124992\r\n1.49,76.16388328000001\r\n1.495,76.03566640000001\r\n1.5,76.0535304\r\n1.505,76.46625384000001\r\n1.51,76.42648360000001\r\n1.515,76.63196208000001\r\n1.52,76.83719648\r\n1.525,76.80412128\r\n1.53,76.80207379667267\r\n1.535,77.01673446267895\r\n1.54,77.09249520000002\r\n1.545,77.05023920000001\r\n1.55,76.81952722898716\r\n1.555,76.88359531978467\r\n1.56,77.01059093014217\r\n1.565,76.92310813742557\r\n1.57,76.9675923761296\r\n1.575,76.90184697142857\r\n1.58,76.85553611428571\r\n1.585,76.86346022857144\r\n1.59,77.07435851428572\r\n1.595,77.1257188\r\n1.6,77.09660965714285\r\n1.605,77.03927651428573\r\n1.61,77.2193206857143\r\n1.615,77.21931263974628\r\n1.62,77.02869658922587\r\n1.625,76.9804241359752\r\n1.63,76.8663216\r\n1.635,76.78370470005572\r\n1.64,76.8403843669081\r\n1.645,76.88527355730285\r\n1.65,76.90235678321143\r\n1.655,76.89296948674449\r\n1.66,76.88379418924873\r\n1.665,76.6238771262218\r\n1.67,76.37858511457296\r\n1.675,76.41813285996642\r\n1.68,76.44056541846774\r\n1.685,76.4675304\r\n1.69,76.5297424\r\n1.695,76.4265392\r\n1.7,76.2130592\r\n1.705,76.30321007311409\r\n1.71,76.28574837788\r\n1.715,76.10685437788001\r\n1.72,75.99582294063676\r\n1.725,75.8627812\r\n1.73,75.5738272\r\n1.735,75.3733519\r\n1.74,75.23186240000001\r\n1.745,75.1455934\r\n1.75,75.1511502\r\n1.755,75.2944457\r\n1.76,75.08600183621296\r\n1.765,74.8108187438314\r\n1.77,74.6204075041124\r\n1.775,74.24953862368\r\n1.78,73.75835462368\r\n1.785,73.50485136997\r\n1.79,73.25787554382002\r\n1.795,73.02068454382001\r\n1.8,72.78803429225539\r\n1.805,72.55652095902401\r\n1.81,72.40447215902401\r\n1.815,72.25242323794401\r\n1.82,72.094320437944\r\n1.825,71.93622736576802\r\n1.83,72.26451576576802\r\n1.835,72.592793281952\r\n1.84,72.376890881952\r\n1.845,72.1610023108\r\n1.85,72.6365423108\r\n1.855,73.112073063168\r\n1.86,73.125231463168\r\n1.865,73.13838287623524\r\n1.87,72.80219463811763\r\n1.875,72.4660064\r\n1.88,71.959758\r\n1.885,71.4535096\r\n1.89,71.01818560000001\r\n1.895,70.5828616\r\n1.9,70.190134\r\n1.905,69.7974064\r\n1.91,69.2764976\r\n1.915,68.7555888\r\n1.92,68.7439896\r\n1.925,68.7323904\r\n1.93,68.74409691706518\r\n1.935,68.755799557248\r\n1.94,68.573661957248\r\n1.945,68.39153178494401\r\n1.95,68.58077898494402\r\n1.955,68.77002353968801\r\n1.96,68.827007939688\r\n1.965,68.88399334713054\r\n1.97,68.99134987356527\r\n1.975,69.09870640000001\r\n1.98,68.9321876\r\n1.985,68.76566880000001\r\n1.99,68.7569928\r\n1.995,68.7483168\r\n2.0,68.62117647140329\r\n2.005,68.49403614280658\r\n2.01,68.419202696648\r\n2.015,68.34437029664801\r\n2.02,68.0770141472\r\n2.025,67.80965414720002\r\n2.03,67.58173695832801\r\n2.035,67.35382055832801\r\n2.04,67.107370129016\r\n2.045,66.86091932901603\r\n2.05,66.65573050376001\r\n2.055,66.45054250376002\r\n2.06,65.926922072536\r\n2.065,65.40329527253598\r\n2.07,64.90694776346963\r\n2.075,64.41060080000001\r\n2.08,63.8120892\r\n2.085,63.2135776\r\n2.09,62.803750400000006\r\n2.095,62.39392320000001\r\n2.1,62.19614520000001\r\n2.105,61.998367200000004\r\n2.11,60.8694768\r\n2.115,59.740586400000005\r\n2.12,59.394188\r\n2.125,59.0477896\r\n2.13,57.968828800000004\r\n2.135,56.88986800000001\r\n2.14,54.1224076\r\n2.145,51.3549472\r\n2.15,48.4131648\r\n2.155,45.471382399999996\r\n2.16,44.463346\r\n2.165,43.4553096\r\n2.17,43.9884136\r\n2.175,44.521517599999996\r\n2.18,44.393053915363154\r\n2.185,44.264576776320055\r\n2.19,43.463392776320006\r\n2.195,42.66216823384087\r\n2.2,39.83386028307957\r\n2.205,37.00555233231826\r\n2.21,40.04028580127989\r\n2.215,43.07525380128004\r\n2.22,47.575188600198146\r\n2.225,52.07518200013224\r\n2.23,52.68304584428001\r\n2.235,53.290831844279985\r\n2.24,53.03961302472\r\n2.245,52.78837702471999\r\n2.25,52.714172684016006\r\n2.255,52.639971884016\r\n2.26,52.267272654104005\r\n2.265,51.89456745410398\r\n2.27,51.16801053128\r\n2.275,50.44144653128003\r\n2.28,49.94296116961602\r\n2.285,49.44448036961602\r\n2.29,48.575099387768034\r\n2.295,47.705710987768036\r\n2.3,47.308483944352005\r\n2.305,46.91126634435201\r\n2.31,45.972678371976\r\n2.315,45.03407957197596\r\n2.32,45.040550335103354\r\n2.325,45.04704\r\n2.33,45.3598212\r\n2.335,45.67260240000001\r\n2.34,45.1687836\r\n2.345,44.6649648\r\n2.35,43.9340092\r\n2.355,43.203053600000004\r\n2.36,43.233099200000005\r\n2.365,43.2631448\r\n2.37,42.37190280000001\r\n2.375,41.48066080000001\r\n2.38,41.121258623616576\r\n2.385,40.76185644723315\r\n2.39,41.11858002056543\r\n2.395,41.654312652956385\r\n2.4,42.19004528534733\r\n2.405,42.1107551454797\r\n2.41,42.031452704910585\r\n2.415,41.952150264341476\r\n2.42,41.65086544410616\r\n2.425,41.01660705437157\r\n2.43,40.38234866463697\r\n2.435,39.74809027490237\r\n2.44,39.11383188516776\r\n2.445,38.62906397222152\r\n2.45,38.14429904914461\r\n2.455,37.6595341260677\r\n2.46,37.17476920299078\r\n2.465,36.690004279913865\r\n2.47,36.23752952802401\r\n2.475,35.79312832802401\r\n2.48,35.348727128024\r\n2.485,34.904325928023994\r\n2.49,34.459924728023985\r\n2.495,34.015523528023984\r\n2.5,33.76525162600266\r\n",
+   "file_name": null,
+   "wavelength_unit": "um",
+   "reflectance_scale": "percent",
+   "resampling_consent": true,
+   "config": {
+    "method": "sam",
+    "wavelength_range_nm": null,
+    "continuum_removal": true,
+    "normalisation": null
+   },
+   "result_key": "6e9d6d01c6fa88b48469bc83919b68b9d95880e720103353c53de639918932b0",
+   "resampled": true,
+   "n_references": 8,
+   "unknown_sha256": "9a0fbc293e4bf0557a45a65c278fb520bf98bc9436dd34fa680aa65a2f5bfe8e",
+   "unknown_operations": [
+    "unit conversion: Wavelength: micrometres multiplied by 1000 to give nanometres.",
+    "unit conversion: Reflectance: percent divided by 100 to give a 0 to 1 fraction.",
+    "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+    "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)"
+   ],
+   "report": {
+    "unknown_name": "uploaded spectrum",
+    "status": "candidates_ranked",
+    "method": "sam",
+    "method_label": "Spectral Angle Mapper (SAM)",
+    "score_name": "spectral_angle_rad",
+    "score_kind": "distance",
+    "lower_is_better": true,
+    "config": {
+     "method": "sam",
+     "wavelength_range_nm": null,
+     "continuum_removal": true,
+     "normalisation": null,
+     "min_channels": 30,
+     "min_span_nm": 100.0
+    },
+    "candidates": [
+     {
+      "rank": 1,
+      "reference_name": "Kaolinite (KGa-1)",
+      "mineral_name": "Kaolinite",
+      "catalogue_key": "kaolinite_kga1",
+      "sample_id": "KGa-1",
+      "spectrometer_code": "BECKb",
+      "instrument_family": "BECK",
+      "method": "sam",
+      "method_label": "Spectral Angle Mapper (SAM)",
+      "score_name": "spectral_angle_rad",
+      "score": 0.0026720419774284515,
+      "score_kind": "distance",
+      "score_units": "radians",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.04859378744917872,
+      "n_channels": 415,
+      "wavelength_range_nm": [
+       401.09998,
+       2496.0000999999997
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "restriction to channels valid in both spectra",
+       "continuum removal (upper convex hull)"
+      ],
+      "unknown_operations": [
+       "unit conversion: Wavelength: micrometres multiplied by 1000 to give nanometres.",
+       "unit conversion: Reflectance: percent divided by 100 to give a 0 to 1 fraction.",
+       "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 415 valid channels (401.1-2496.0 nm, 46 hull points)"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 2 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 63 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 415 valid channels (401.1-2496.0 nm, 41 hull points)"
+      ],
+      "warnings": [
+       "'uploaded spectrum' was resampled by linear interpolation without instrument-response convolution. Sharing wavelength centres does not give the two spectra equivalent spectral resolution; narrow absorption features may differ for instrumental reasons.",
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed.",
+       "'uploaded spectrum' was linearly interpolated onto USGS Beckman grid (480 channels). This is NOT an instrument-response (bandpass) convolution: the result keeps the source instrument's resolution, not that of the target grid, and is not equivalent to a measurement on the target instrument. Fine absorption detail may be misrepresented."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Filename labels are reproduced verbatim; their meaning is not defined in the ASCII archive and is not interpreted here.",
+       "'(wxl)' must NOT be read as a crystallinity statement; the archive does not define it.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed."
+      ],
+      "details": {
+       "spectral_angle_deg": 0.15309672798844104
+      },
+      "resolution_status": "resampled_without_convolution",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 2,
+      "reference_name": "Montmorillonite (SWy-1)",
+      "mineral_name": "Montmorillonite",
+      "catalogue_key": "montmorillonite_swy1",
+      "sample_id": "SWy-1",
+      "spectrometer_code": "BECKb",
+      "instrument_family": "BECK",
+      "method": "sam",
+      "method_label": "Spectral Angle Mapper (SAM)",
+      "score_name": "spectral_angle_rad",
+      "score": 0.05126582942660717,
+      "score_kind": "distance",
+      "score_units": "radians",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.019958051974705286,
+      "n_channels": 415,
+      "wavelength_range_nm": [
+       401.09998,
+       2496.0000999999997
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "restriction to channels valid in both spectra",
+       "continuum removal (upper convex hull)"
+      ],
+      "unknown_operations": [
+       "unit conversion: Wavelength: micrometres multiplied by 1000 to give nanometres.",
+       "unit conversion: Reflectance: percent divided by 100 to give a 0 to 1 fraction.",
+       "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 415 valid channels (401.1-2496.0 nm, 46 hull points)"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 2 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 63 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 415 valid channels (401.1-2496.0 nm, 24 hull points)"
+      ],
+      "warnings": [
+       "'uploaded spectrum' was resampled by linear interpolation without instrument-response convolution. Sharing wavelength centres does not give the two spectra equivalent spectral resolution; narrow absorption features may differ for instrumental reasons.",
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed.",
+       "'uploaded spectrum' was linearly interpolated onto USGS Beckman grid (480 channels). This is NOT an instrument-response (bandpass) convolution: the result keeps the source instrument's resolution, not that of the target grid, and is not equivalent to a measurement on the target instrument. Fine absorption detail may be misrepresented."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "NOT representative of Martian Fe/Mg smectites. Montmorillonite is an Al-rich smectite species; Fe/Mg smectites such as nontronite and saponite are different minerals. This entry is a montmorillonite reference only.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed."
+      ],
+      "details": {
+       "spectral_angle_deg": 2.9373156593821723
+      },
+      "resolution_status": "resampled_without_convolution",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 3,
+      "reference_name": "Labradorite (HS17.3B)",
+      "mineral_name": "Labradorite",
+      "catalogue_key": "labradorite_hs17_3b",
+      "sample_id": "HS17.3B",
+      "spectrometer_code": "BECKc",
+      "instrument_family": "BECK",
+      "method": "sam",
+      "method_label": "Spectral Angle Mapper (SAM)",
+      "score_name": "spectral_angle_rad",
+      "score": 0.07122388140131246,
+      "score_kind": "distance",
+      "score_units": "radians",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.026624838934228942,
+      "n_channels": 414,
+      "wavelength_range_nm": [
+       401.09998,
+       2496.0000999999997
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "restriction to channels valid in both spectra",
+       "continuum removal (upper convex hull)"
+      ],
+      "unknown_operations": [
+       "unit conversion: Wavelength: micrometres multiplied by 1000 to give nanometres.",
+       "unit conversion: Reflectance: percent divided by 100 to give a 0 to 1 fraction.",
+       "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)",
+       "channel exclusion (not valid in both spectra): 1 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 414 valid channels (401.1-2496.0 nm, 46 hull points)"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 3 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 63 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 414 valid channels (401.1-2496.0 nm, 8 hull points)"
+      ],
+      "warnings": [
+       "'uploaded spectrum' was resampled by linear interpolation without instrument-response convolution. Sharing wavelength centres does not give the two spectra equivalent spectral resolution; narrow absorption features may differ for instrumental reasons.",
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed.",
+       "'uploaded spectrum' was linearly interpolated onto USGS Beckman grid (480 channels). This is NOT an instrument-response (bandpass) convolution: the result keeps the source instrument's resolution, not that of the target grid, and is not equivalent to a measurement on the target instrument. Fine absorption detail may be misrepresented."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed.",
+       "This is the only Beckman labradorite. It has one deleted channel at 0.843 um in addition to two at the short-wavelength end.",
+       "Plagioclase generally shows few strong VNIR absorptions, so this entry may be of limited use for VNIR discrimination (general expectation; not tested on this spectrum)."
+      ],
+      "details": {
+       "spectral_angle_deg": 4.080827804835524
+      },
+      "resolution_status": "resampled_without_convolution",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 4,
+      "reference_name": "Enstatite (NMNH128288)",
+      "mineral_name": "Enstatite",
+      "catalogue_key": "enstatite_nmnh128288",
+      "sample_id": "NMNH128288",
+      "spectrometer_code": "BECKc",
+      "instrument_family": "BECK",
+      "method": "sam",
+      "method_label": "Spectral Angle Mapper (SAM)",
+      "score_name": "spectral_angle_rad",
+      "score": 0.0978487203355414,
+      "score_kind": "distance",
+      "score_units": "radians",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.022671644703973967,
+      "n_channels": 415,
+      "wavelength_range_nm": [
+       401.09998,
+       2496.0000999999997
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "restriction to channels valid in both spectra",
+       "continuum removal (upper convex hull)"
+      ],
+      "unknown_operations": [
+       "unit conversion: Wavelength: micrometres multiplied by 1000 to give nanometres.",
+       "unit conversion: Reflectance: percent divided by 100 to give a 0 to 1 fraction.",
+       "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 415 valid channels (401.1-2496.0 nm, 46 hull points)"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 5 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 60 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 415 valid channels (401.1-2496.0 nm, 16 hull points)"
+      ],
+      "warnings": [
+       "'uploaded spectrum' was resampled by linear interpolation without instrument-response convolution. Sharing wavelength centres does not give the two spectra equivalent spectral resolution; narrow absorption features may differ for instrumental reasons.",
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed.",
+       "'uploaded spectrum' was linearly interpolated onto USGS Beckman grid (480 channels). This is NOT an instrument-response (bandpass) convolution: the result keeps the source instrument's resolution, not that of the target grid, and is not equivalent to a measurement on the target instrument. Fine absorption detail may be misrepresented."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed.",
+       "UNRESOLVED: whether an Fe-bearing orthopyroxene (Bronzite HS9.3B, BECKc, Record 2033; Hypersthene NMNHC2368, BECKb, Record 5268; or the Hypersthene PYX02.a-h BECKc series) is a better Mars-relevant reference cannot be decided from this archive, which carries no compositions. This enstatite is the only Beckman enstatite."
+      ],
+      "details": {
+       "spectral_angle_deg": 5.606318705982434
+      },
+      "resolution_status": "resampled_without_convolution",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 5,
+      "reference_name": "Jarosite (JR2501)",
+      "mineral_name": "Jarosite",
+      "catalogue_key": "jarosite_jr2501",
+      "sample_id": "JR2501",
+      "spectrometer_code": "BECKb",
+      "instrument_family": "BECK",
+      "method": "sam",
+      "method_label": "Spectral Angle Mapper (SAM)",
+      "score_name": "spectral_angle_rad",
+      "score": 0.12052036503951537,
+      "score_kind": "distance",
+      "score_units": "radians",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.002148744885102513,
+      "n_channels": 415,
+      "wavelength_range_nm": [
+       401.09998,
+       2496.0000999999997
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "restriction to channels valid in both spectra",
+       "continuum removal (upper convex hull)"
+      ],
+      "unknown_operations": [
+       "unit conversion: Wavelength: micrometres multiplied by 1000 to give nanometres.",
+       "unit conversion: Reflectance: percent divided by 100 to give a 0 to 1 fraction.",
+       "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 415 valid channels (401.1-2496.0 nm, 46 hull points)"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 1 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 64 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 415 valid channels (401.1-2496.0 nm, 20 hull points)"
+      ],
+      "warnings": [
+       "'uploaded spectrum' was resampled by linear interpolation without instrument-response convolution. Sharing wavelength centres does not give the two spectra equivalent spectral resolution; narrow absorption features may differ for instrumental reasons.",
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed.",
+       "'uploaded spectrum' was linearly interpolated onto USGS Beckman grid (480 channels). This is NOT an instrument-response (bandpass) convolution: the result keeps the source instrument's resolution, not that of the target grid, and is not equivalent to a measurement on the target instrument. Fine absorption detail may be misrepresented."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Filename labels are reproduced verbatim; their meaning is not defined in the ASCII archive and is not interpreted here.",
+       "NATURAL/SYNTHETIC ORIGIN IS UNKNOWN. Do not describe this sample as natural. Four other Beckman jarosite spectra (GDS98, GDS99, GDS100, GDS101) are labelled 'Syn'; this one is not, which does not establish that it is natural.",
+       "Chosen provisionally; GDS99 'K_200C_Syn' (BECKa) was the earlier candidate."
+      ],
+      "details": {
+       "spectral_angle_deg": 6.9053082621402675
+      },
+      "resolution_status": "resampled_without_convolution",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 6,
+      "reference_name": "Olivine (GDS71.b)",
+      "mineral_name": "Olivine",
+      "catalogue_key": "olivine_gds71b",
+      "sample_id": "GDS71.b",
+      "spectrometer_code": "BECKb",
+      "instrument_family": "BECK",
+      "method": "sam",
+      "method_label": "Spectral Angle Mapper (SAM)",
+      "score_name": "spectral_angle_rad",
+      "score": 0.12266910992461788,
+      "score_kind": "distance",
+      "score_units": "radians",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.04234823345834418,
+      "n_channels": 415,
+      "wavelength_range_nm": [
+       401.09998,
+       2496.0000999999997
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "restriction to channels valid in both spectra",
+       "continuum removal (upper convex hull)"
+      ],
+      "unknown_operations": [
+       "unit conversion: Wavelength: micrometres multiplied by 1000 to give nanometres.",
+       "unit conversion: Reflectance: percent divided by 100 to give a 0 to 1 fraction.",
+       "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 415 valid channels (401.1-2496.0 nm, 46 hull points)"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 13 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 52 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 415 valid channels (401.1-2496.0 nm, 14 hull points)"
+      ],
+      "warnings": [
+       "'uploaded spectrum' was resampled by linear interpolation without instrument-response convolution. Sharing wavelength centres does not give the two spectra equivalent spectral resolution; narrow absorption features may differ for instrumental reasons.",
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed.",
+       "'uploaded spectrum' was linearly interpolated onto USGS Beckman grid (480 channels). This is NOT an instrument-response (bandpass) convolution: the result keeps the source instrument's resolution, not that of the target grid, and is not equivalent to a measurement on the target instrument. Fine absorption detail may be misrepresented."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Filename labels are reproduced verbatim; their meaning is not defined in the ASCII archive and is not interpreted here.",
+       "'Fo91' is a label in the filename/title; the composition measurement behind it is not part of this archive.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed.",
+       "This sample has 13 deleted channels (3 near 0.21-0.22 um, 10 at 2.688-2.976 um), more than most catalogue entries.",
+       "GDS71.a (Fo91, '65um') is the sibling Beckman spectrum; GDS70.a-d are labelled Fo89, not Fo91."
+      ],
+      "details": {
+       "spectral_angle_deg": 7.028422275306965
+      },
+      "resolution_status": "resampled_without_convolution",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 7,
+      "reference_name": "Gypsum (HS333.3B)",
+      "mineral_name": "Gypsum",
+      "catalogue_key": "gypsum_hs333_3b",
+      "sample_id": "HS333.3B",
+      "spectrometer_code": "BECKa",
+      "instrument_family": "BECK",
+      "method": "sam",
+      "method_label": "Spectral Angle Mapper (SAM)",
+      "score_name": "spectral_angle_rad",
+      "score": 0.16501734338296206,
+      "score_kind": "distance",
+      "score_units": "radians",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.2015061349779839,
+      "n_channels": 414,
+      "wavelength_range_nm": [
+       401.09998,
+       2496.0000999999997
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "restriction to channels valid in both spectra",
+       "continuum removal (upper convex hull)"
+      ],
+      "unknown_operations": [
+       "unit conversion: Wavelength: micrometres multiplied by 1000 to give nanometres.",
+       "unit conversion: Reflectance: percent divided by 100 to give a 0 to 1 fraction.",
+       "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)",
+       "channel exclusion (not valid in both spectra): 1 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 414 valid channels (401.1-2496.0 nm, 46 hull points)"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 3 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 63 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 414 valid channels (401.1-2496.0 nm, 18 hull points)"
+      ],
+      "warnings": [
+       "'uploaded spectrum' was resampled by linear interpolation without instrument-response convolution. Sharing wavelength centres does not give the two spectra equivalent spectral resolution; narrow absorption features may differ for instrumental reasons.",
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed.",
+       "'uploaded spectrum' was linearly interpolated onto USGS Beckman grid (480 channels). This is NOT an instrument-response (bandpass) convolution: the result keeps the source instrument's resolution, not that of the target grid, and is not equivalent to a measurement on the target instrument. Fine absorption detail may be misrepresented."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Filename labels are reproduced verbatim; their meaning is not defined in the ASCII archive and is not interpreted here.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed.",
+       "SU2202 (BECKa) is the only other Beckman gypsum. HS333.3B was chosen provisionally because the same sample also appears in the ASD and Nicolet files (not used here)."
+      ],
+      "details": {
+       "spectral_angle_deg": 9.454797322304788
+      },
+      "resolution_status": "resampled_without_convolution",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 8,
+      "reference_name": "Hematite (GDS27)",
+      "mineral_name": "Hematite",
+      "catalogue_key": "hematite_gds27",
+      "sample_id": "GDS27",
+      "spectrometer_code": "BECKa",
+      "instrument_family": "BECK",
+      "method": "sam",
+      "method_label": "Spectral Angle Mapper (SAM)",
+      "score_name": "spectral_angle_rad",
+      "score": 0.36652347836094595,
+      "score_kind": "distance",
+      "score_units": "radians",
+      "lower_is_better": true,
+      "score_gap_to_next": null,
+      "n_channels": 415,
+      "wavelength_range_nm": [
+       401.09998,
+       2496.0000999999997
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "restriction to channels valid in both spectra",
+       "continuum removal (upper convex hull)"
+      ],
+      "unknown_operations": [
+       "unit conversion: Wavelength: micrometres multiplied by 1000 to give nanometres.",
+       "unit conversion: Reflectance: percent divided by 100 to give a 0 to 1 fraction.",
+       "invalid-channel masking: 0 of 421 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "explicit linear resampling onto USGS Beckman grid (480 channels) (480 channels, 415 valid; no extrapolation, no interpolation across invalid channels; no instrument-response convolution; FWHM set to unknown)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 415 valid channels (401.1-2496.0 nm, 46 hull points)"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 6 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 59 channel(s) excluded",
+       "continuum removal: divided by upper convex hull over 415 valid channels (401.1-2496.0 nm, 17 hull points)"
+      ],
+      "warnings": [
+       "'uploaded spectrum' was resampled by linear interpolation without instrument-response convolution. Sharing wavelength centres does not give the two spectra equivalent spectral resolution; narrow absorption features may differ for instrumental reasons.",
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed.",
+       "'uploaded spectrum' was linearly interpolated onto USGS Beckman grid (480 channels). This is NOT an instrument-response (bandpass) convolution: the result keeps the source instrument's resolution, not that of the target grid, and is not equivalent to a measurement on the target instrument. Fine absorption detail may be misrepresented."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed.",
+       "10 other Beckman hematite spectra exist (e.g. GDS69.a-g size-labelled series, WS161, HS45.3, FE2602); this one was chosen provisionally."
+      ],
+      "details": {
+       "spectral_angle_deg": 21.00024840253676
+      },
+      "resolution_status": "resampled_without_convolution",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     }
+    ],
+    "excluded": [],
+    "caveats": [
+     "Scores rank numerical similarity between spectra over the channels compared. They are not probabilities and do not establish mineral identity.",
+     "A strong numerical match is not a scientifically reliable identification. That requires diagnostic absorption features, geological context and, ideally, independent measurements.",
+     "Reflectance spectra alone do not determine elemental composition.",
+     "Reference spectra are laboratory measurements of prepared samples and are not equivalent to remote or planetary observations.",
+     "Only the supplied reference spectra were compared. A material that is not in the reference set cannot appear as a candidate, and the best-ranked candidate may still be wrong.",
+     "8 reference spectra were supplied; 8 were scored and 0 could not be compared."
+    ]
+   },
+   "comparisons": {
+    "1": {
+     "reference_name": "Kaolinite (KGa-1)",
+     "score": 0.0026720419774284515,
+     "wavelength_range_nm": [
+      401.09998,
+      2496.0000999999997
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "restriction to channels valid in both spectra",
+      "continuum removal (upper convex hull)"
+     ],
+     "arrays_sha256": "8eb38c1030bece85cc46879af9769d53de4eb38d148950d260485c4e99160ad6"
+    },
+    "2": {
+     "reference_name": "Montmorillonite (SWy-1)",
+     "score": 0.05126582942660717,
+     "wavelength_range_nm": [
+      401.09998,
+      2496.0000999999997
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "restriction to channels valid in both spectra",
+      "continuum removal (upper convex hull)"
+     ],
+     "arrays_sha256": "0d94e8383412c7b53659e2121ce7aa566690bbe494d61aa4e722e8d687f55ba7"
+    },
+    "3": {
+     "reference_name": "Labradorite (HS17.3B)",
+     "score": 0.07122388140131246,
+     "wavelength_range_nm": [
+      401.09998,
+      2496.0000999999997
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "restriction to channels valid in both spectra",
+      "continuum removal (upper convex hull)"
+     ],
+     "arrays_sha256": "6044461adae0b62fbbffc74635169f6b1414616093400be0386964ed914ca94a"
+    },
+    "4": {
+     "reference_name": "Enstatite (NMNH128288)",
+     "score": 0.0978487203355414,
+     "wavelength_range_nm": [
+      401.09998,
+      2496.0000999999997
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "restriction to channels valid in both spectra",
+      "continuum removal (upper convex hull)"
+     ],
+     "arrays_sha256": "d7a4aba8752e63333f1f2d745d4b907d529bea0b7d7080e3ec40f4a0453c5a79"
+    },
+    "5": {
+     "reference_name": "Jarosite (JR2501)",
+     "score": 0.12052036503951537,
+     "wavelength_range_nm": [
+      401.09998,
+      2496.0000999999997
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "restriction to channels valid in both spectra",
+      "continuum removal (upper convex hull)"
+     ],
+     "arrays_sha256": "d7b31c2febec027783ee2b35b2751f7095ff73037ce3b2a98c83699b37063930"
+    },
+    "6": {
+     "reference_name": "Olivine (GDS71.b)",
+     "score": 0.12266910992461788,
+     "wavelength_range_nm": [
+      401.09998,
+      2496.0000999999997
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "restriction to channels valid in both spectra",
+      "continuum removal (upper convex hull)"
+     ],
+     "arrays_sha256": "0e99b698d89e44795559e441c45d96eea420549e62780c3aeb0193c2fdf5c2ea"
+    },
+    "7": {
+     "reference_name": "Gypsum (HS333.3B)",
+     "score": 0.16501734338296206,
+     "wavelength_range_nm": [
+      401.09998,
+      2496.0000999999997
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "restriction to channels valid in both spectra",
+      "continuum removal (upper convex hull)"
+     ],
+     "arrays_sha256": "76f6686423b61719f20f7f9b9500e3a52818cf1f8c436281539725b818bc2da5"
+    },
+    "8": {
+     "reference_name": "Hematite (GDS27)",
+     "score": 0.36652347836094595,
+     "wavelength_range_nm": [
+      401.09998,
+      2496.0000999999997
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "restriction to channels valid in both spectra",
+      "continuum removal (upper convex hull)"
+     ],
+     "arrays_sha256": "f304a7ab4c5dfa99ff3beb6761e8b2f08c91d7aa7b4b6b95731b6e456a6a849c"
+    }
+   }
+  },
+  "on_reference_grid_sam_default": {
+   "csv": "wavelength_nm,reflectance\r\n205.1,0.36316398907169467\r\n213.10002,0.3652086572638834\r\n221.1,0.3672069474981737\r\n229.1,0.3691574540116791\r\n236.1,0.3708238543050625\r\n242.10002,0.37222154689953996\r\n248.10001,0.3735903448747559\r\n253.6,0.3748192314377781\r\n258.6,0.37591459212770684\r\n263.59999,0.37698886379180196\r\n268.59999,0.37804175232517134\r\n273.09999,0.3789708257291921\r\n277.1,0.3797817607428382\r\n281.09998,0.38057850654948017\r\n285.09997999999996,0.38136093151983913\r\n289.09999,0.3821288944405855\r\n293.1,0.38288225681229077\r\n297.10001,0.38362088470518113\r\n301.09999,0.38434464143678726\r\n305.09999,0.38505340744368666\r\n309.09999999999997,0.3857470547839361\r\n313.09998,0.38642545332240485\r\n317.09999,0.3870884926319703\r\n321.1,0.3877360496948033\r\n325.1,0.3883680078304737\r\n329.10001,0.3889842578517151\r\n333.09999,0.38958468416097475\r\n337.1,0.3901691890231518\r\n341.09998,0.390737659761428\r\n345.09999000000005,0.3912900038423081\r\n349.09999000000005,0.39182611742854306\r\n353.1,0.39234590789251456\r\n357.10001,0.39284928146732523\r\n360.60002000000003,0.3932761960948347\r\n363.60002000000003,0.39363201920635815\r\n366.60004000000004,0.39397848147243253\r\n369.60003,0.3943155425198524\r\n372.60002,0.39464317215449224\r\n375.60001,0.3949613376138799\r\n378.59999999999997,0.3952700070819468\r\n381.09997,0.39551995332164264\r\n383.09997,0.39571513759236077\r\n385.09998,0.3959060688167214\r\n387.09998,0.3960927365996281\r\n389.09999,0.3962751345113537\r\n391.09999,0.39645325262139114\r\n393.09999,0.39662708393607793\r\n395.1,0.3967966215665416\r\n397.1,0.3969618562824426\r\n399.10001,0.3971227823923107\r\n401.09998,0.3972793888179312\r\n403.09998,0.3974316741126962\r\n405.09999000000005,0.3975796298558104\r\n407.09999000000005,0.3977232479919427\r\n409.1,0.39786252357420077\r\n411.09997,0.39799744702860673\r\n412.80001,0.39810871207044557\r\n415.80001,0.398297370134744\r\n418.8,0.3984761979642512\r\n421.80002,0.3986451799621889\r\n424.80003999999997,0.39880429739280926\r\n427.80003,0.39895353290138225\r\n430.80002,0.3990928732050939\r\n433.80001,0.3992223043701229\r\n436.80003,0.39934181459898993\r\n439.80002,0.39945138955068266\r\n442.80002,0.3995510198281104\r\n445.80001000000004,0.39964069480419867\r\n448.79999999999995,0.399720405860266\r\n451.29999999999995,0.39977921481636886\r\n453.29999999999995,0.39982127322924466\r\n455.29999999999995,0.3998588951575195\r\n457.30001,0.3998920790839347\r\n459.30001,0.39992082320181827\r\n461.29999,0.39994512618985\r\n463.29999,0.399964987453964\r\n465.29999,0.39998040584620187\r\n467.3,0.3999913807250685\r\n469.3,0.3999979114930456\r\n471.29998,0.39999999792721885\r\n473.29998,0.39999763997658727\r\n475.29998,0.39999083770286165\r\n477.29999,0.3999795913410233\r\n479.29999000000004,0.39996390150337136\r\n481.3,0.39994376873033854\r\n483.3,0.39991919411803745\r\n485.3,0.399890178669112\r\n487.30001,0.39985672349476137\r\n489.30001,0.39981883041642563\r\n491.29999000000004,0.39977650140752813\r\n493.29999000000004,0.39972973750276564\r\n495.29999000000004,0.3996785411816416\r\n497.3,0.39962291443033604\r\n499.3,0.39956286027740245\r\n501.29998,0.3994983817917524\r\n503.30001000000004,0.3994294794828378\r\n505.29999000000004,0.3993561598579619\r\n507.30001999999996,0.3992784225098561\r\n509.29999000000004,0.399196275201994\r\n511.29997000000003,0.3991097188755766\r\n513.3,0.39901875544809706\r\n515.29998,0.39892339351036477\r\n517.30001,0.3988236325326726\r\n519.29998,0.39871948246842315\r\n521.29996,0.39861094446583756\r\n523.2999900000001,0.39849802098070786\r\n525.2999699999999,0.3983807226778053\r\n527.3,0.39825904890557284\r\n529.2999699999999,0.39813301179628363\r\n531.29995,0.3980026127039032\r\n533.29998,0.3978678546197943\r\n535.29996,0.39772875027084126\r\n537.29999,0.397585298884361\r\n539.29996,0.39743751475801825\r\n541.3,0.3972853948216215\r\n543.30003,0.3971289517259631\r\n545.3000099999999,0.39696819574733033\r\n547.30004,0.39680312599277184\r\n549.3000099999999,0.396633758909472\r\n551.29999,0.3964600962581466\r\n553.30002,0.3962821420907413\r\n555.3000000000001,0.39609991321368454\r\n557.30003,0.39591340861474944\r\n559.3000099999999,0.3957226459078882\r\n561.29998,0.3955276299477671\r\n563.3000099999999,0.3953283624167648\r\n565.29999,0.3951248630986621\r\n567.30002,0.3949171308630811\r\n569.3000000000001,0.39470518532876414\r\n571.29997,0.3944890318661602\r\n573.3000000000001,0.39426867235898594\r\n575.29998,0.39404412868880323\r\n577.3000099999999,0.39381539960833906\r\n579.29999,0.3935825067193294\r\n581.2999599999999,0.39334545590203907\r\n583.29999,0.3931042492394302\r\n585.29997,0.39285891068653517\r\n587.3000000000001,0.3926094388805714\r\n589.2999799999999,0.39235585738226897\r\n591.30001,0.39209816478305815\r\n593.3000400000001,0.3918363788244419\r\n595.30002,0.3915705178391713\r\n597.3000499999999,0.391300580350468\r\n599.30003,0.3910265918518913\r\n601.1000300000001,0.3907765404070418\r\n602.7,0.3905515329561185\r\n604.30002,0.39032394276755744\r\n605.89999,0.3900937905389522\r\n607.50008,0.3898610581948233\r\n609.1000399999999,0.3896257887410989\r\n610.7000099999999,0.38938796857075786\r\n612.29998,0.38914760591068354\r\n613.9000100000001,0.38890469844126807\r\n615.5000299999999,0.3886592635800961\r\n617.10006,0.38841130524078105\r\n618.70003,0.3881608414422941\r\n620.29999,0.3879078716465538\r\n621.8999600000001,0.38765239988666456\r\n623.50005,0.38739441556131377\r\n625.10002,0.38713396470381006\r\n626.6999800000001,0.38687103711897264\r\n628.30001,0.3866056269997342\r\n629.89998,0.38633776343617693\r\n631.6999800000001,0.38603347620797734\r\n633.70001,0.38569174209917356\r\n635.69999,0.38534620805426567\r\n637.70002,0.3849968721539149\r\n639.7,0.3846437673902619\r\n641.70003,0.38428689180191483\r\n643.70006,0.3839262700309795\r\n645.7000400000001,0.3835619272606637\r\n647.70007,0.3831938614671519\r\n649.7000499999999,0.38282210741148165\r\n651.70002,0.3824466743468798\r\n653.70005,0.3820675656812543\r\n655.70003,0.38168481908656354\r\n657.70006,0.3812984324367644\r\n659.7000400000001,0.38090844222316095\r\n661.70001,0.38051485814093855\r\n663.7000400000001,0.3801176837726298\r\n665.70002,0.37971695858733207\r\n667.70005,0.3793126803591366\r\n670.19999,0.3788023975300705\r\n673.2000099999999,0.37818281899513895\r\n676.19997,0.3775554347648352\r\n679.19999,0.37692028248240145\r\n682.19995,0.376277451066553\r\n685.1999800000001,0.37562697690650143\r\n688.2,0.37496894216649546\r\n691.20002,0.37430341049478943\r\n694.2000400000001,0.37363044844488336\r\n697.20006,0.37295012331331867\r\n700.1999599999999,0.37226253078255234\r\n701.99996,0.37184648858108965\r\n704.0,0.3713811772749612\r\n705.9999700000001,0.37091270980879915\r\n708.0,0.37044107657701764\r\n709.9999799999999,0.3699663244562758\r\n711.99995,0.3694884651918931\r\n713.99999,0.36900750076815314\r\n715.99996,0.3685234862272439\r\n717.99999,0.368036411643217\r\n719.9999700000001,0.3675463254290519\r\n721.99994,0.3670532397000722\r\n723.9999799999999,0.3665571565130874\r\n725.9999499999999,0.3660581326404959\r\n727.99999,0.36555615532987595\r\n729.99996,0.3650512820281572\r\n731.99993,0.3645435176557901\r\n733.99997,0.3640328668569637\r\n735.99994,0.36351938807121287\r\n737.99998,0.3630030681767243\r\n740.0000100000001,0.3624839506467482\r\n741.99998,0.3619620716773011\r\n744.00002,0.36143742052047273\r\n745.9999899999999,0.3609100572180168\r\n748.00003,0.3603799682933047\r\n750.5000200000001,0.3597136020675761\r\n753.50004,0.3589084843983767\r\n756.50001,0.35809748941664293\r\n759.50003,0.35728067118906726\r\n762.49999,0.356458141373282\r\n765.50001,0.355629949321323\r\n768.50003,0.3547961942466177\r\n771.49999,0.3539569763639093\r\n774.50001,0.3531123460265228\r\n777.50003,0.35226240442797824\r\n780.9999600000001,0.3512642331852782\r\n784.99997,0.35011490445497395\r\n788.99997,0.34895666940231873\r\n792.99998,0.347789728142656\r\n796.99999,0.34661429101471014\r\n801.50002,0.3452820236986314\r\n806.50002,0.34378980041065565\r\n811.5000100000001,0.3422854165914593\r\n816.5000100000001,0.34076928409835533\r\n821.9999700000001,0.33908848709424116\r\n828.00001,0.33723990084892985\r\n834.9999799999999,0.3350644666199326\r\n843.00005,0.3325549176930046\r\n851.00001,0.33002225454433676\r\n859.00003,0.32746822448475227\r\n870.9999899999999,0.32360115112203486\r\n883.00002,0.3196962983275896\r\n893.9999899999999,0.31608903478665323\r\n903.99998,0.31279080215140537\r\n913.99997,0.3094783588580632\r\n923.99997,0.306155381724029\r\n932.99997,0.30315874983865526\r\n940.9999799999999,0.3004926033667211\r\n949.0,0.297826103286396\r\n957.00002,0.29516114900430135\r\n963.99999,0.2928320875929847\r\n969.9999700000001,0.2908388052673503\r\n975.9999499999999,0.28884918727303327\r\n981.99993,0.2868640294253979\r\n987.99998,0.28488410269060027\r\n994.00002,0.2829102254982462\r\n1000.0,0.28094320371245146\r\n1006.0,0.2789837978224927\r\n1012.0,0.2770327981331927\r\n1018.0,0.2750909850184141\r\n1023.5000000000001,0.27331972323923615\r\n1028.5,0.2717172511897495\r\n1033.5,0.2701226352775192\r\n1038.5,0.26853631844115644\r\n1043.4999,0.26695877277524865\r\n1048.4999,0.2653903733751538\r\n1053.4999,0.2638315875376932\r\n1058.4999,0.2622828482489099\r\n1063.4999,0.26074458570420356\r\n1068.4999,0.25921722718883444\r\n1073.5,0.25770116675472937\r\n1078.5,0.25619688615983915\r\n1083.5,0.25470477281491805\r\n1088.5,0.25322524118630085\r\n1093.5,0.25175870224548225\r\n1098.5,0.2503055633549603\r\n1103.5,0.2488662281550832\r\n1108.5,0.24744109645192938\r\n1113.5,0.2460305641062528\r\n1118.5,0.24463502292352418\r\n1123.5,0.24325486054509884\r\n1128.5,0.2418904603405408\r\n1133.5,0.24054220130113374\r\n1138.5,0.23921045793460827\r\n1143.5,0.2378956001611142\r\n1148.5,0.23659799321046746\r\n1153.5,0.2353179975206996\r\n1158.5,0.2340559686379386\r\n1163.5,0.23281225711764814\r\n1168.4999,0.23158723273932552\r\n1173.5001,0.23038113892154627\r\n1178.5001,0.22919443185277721\r\n1183.5001,0.2280273925421039\r\n1188.5,0.22688036789850755\r\n1193.5,0.22575363065172804\r\n1198.5,0.2246475169190314\r\n1203.5,0.22356233394712\r\n1208.5,0.22249838316873044\r\n1213.5,0.2214559601189045\r\n1218.5,0.22043535435289768\r\n1223.5,0.2194368493657492\r\n1228.5,0.2184607225135351\r\n1233.5,0.21750724493632673\r\n1238.5,0.21657668148287582\r\n1243.5,0.21566929063704704\r\n1248.5,0.21478532444601856\r\n1253.5,0.21392502845027078\r\n1258.5,0.21308864161538188\r\n1263.5,0.21227639626565026\r\n1268.5,0.21148851801956148\r\n1273.5001,0.21072521070856137\r\n1278.5001,0.20998671688852563\r\n1283.5001,0.20927322617945932\r\n1288.5001,0.20858493676863832\r\n1293.5001,0.20792203984313998\r\n1298.5001,0.20728471953673672\r\n1303.4999,0.20667317682407418\r\n1308.4999,0.20608753264995444\r\n1313.4999,0.2055279746684654\r\n1318.4999,0.20499465830878172\r\n1323.4999,0.20448773171090745\r\n1328.4999,0.2040073356845269\r\n1333.4999,0.20355360366989184\r\n1338.4999,0.20312666170075544\r\n1343.4999,0.20272662836936395\r\n1348.4999,0.202353614793515\r\n1353.4999,0.20200772458569222\r\n1358.4999,0.20168905382428493\r\n1363.4999,0.20139769102689997\r\n1368.4999,0.2011337171257743\r\n1373.5,0.200897200990139\r\n1378.5,0.20068821777763707\r\n1383.5,0.2005068205327351\r\n1388.5,0.20035305964239025\r\n1393.5,0.20022697781697232\r\n1398.5,0.20012861007839985\r\n1403.5,0.20005798375041217\r\n1408.5,0.20001511845097963\r\n1413.5,0.20000002608685422\r\n1418.4999,0.20001271031881185\r\n1423.4999,0.20005316813090404\r\n1428.4999,0.20012138830919246\r\n1433.4999,0.20021735190406625\r\n1438.4999,0.20034103225958833\r\n1443.4999,0.20049239502089963\r\n1448.4999,0.20067139814376195\r\n1453.4999,0.20087799190623656\r\n1458.4999,0.20111211892249567\r\n1463.4999,0.20137371415876237\r\n1468.4999,0.20166270495137534\r\n1473.5,0.20197901762567924\r\n1478.5,0.20232255166711516\r\n1483.5,0.20269321770502385\r\n1488.5,0.20309091277900027\r\n1493.5,0.20351552642074777\r\n1498.5,0.2039669406847628\r\n1503.5,0.20444503018109683\r\n1508.5,0.20494966211018603\r\n1513.5,0.2054806962997394\r\n1518.5,0.20603798524367434\r\n1523.5,0.2066213741430898\r\n1528.5,0.20723070094926482\r\n1533.9999,0.20793070349085435\r\n1540.0,0.208729653656411\r\n1546.0,0.2095650977339893\r\n1551.9999,0.21043669974022639\r\n1558.0,0.21134415551940555\r\n1563.9999,0.2122870416193856\r\n1570.5,0.213348114077833\r\n1577.5,0.21453626601013967\r\n1584.5,0.21577094608656194\r\n1591.5,0.21705148212288977\r\n1598.5,0.2183771769700229\r\n1605.5,0.2197473088935131\r\n1612.5,0.22116113196649034\r\n1619.4999,0.22261785536229606\r\n1626.5,0.22411674934085107\r\n1633.5,0.2256569345457825\r\n1640.4999,0.22723757071745443\r\n1647.4998999999998,0.22885784248595764\r\n1654.4999,0.23051684544958884\r\n1661.5,0.23221370092065147\r\n1668.4999,0.23394741159205368\r\n1676.0001,0.23584491575934247\r\n1684.0,0.23791300458728826\r\n1692.0,0.2400252671205956\r\n1700.0,0.2421801758255691\r\n1708.0001,0.24437622611426119\r\n1716.0001,0.2466118015461327\r\n1724.0,0.24888531101962413\r\n1732.0,0.2511951947477698\r\n1740.0,0.25353978205862426\r\n1748.0,0.25591740578889816\r\n1756.0,0.2583263752841293\r\n1763.9999,0.2607649469403266\r\n1772.0001,0.26323150972297704\r\n1780.0001,0.2657241561171575\r\n1788.0001000000002,0.2682411750004188\r\n1796.0001000000002,0.27078077659873045\r\n1804.9999,0.27366250842953005\r\n1814.9999,0.2768921887388861\r\n1824.9998999999998,0.280147542016829\r\n1834.9998999999998,0.2834249515390616\r\n1844.9999,0.2867207760766177\r\n1854.9999,0.29003135394129725\r\n1864.9999,0.29335300705383244\r\n1875.0,0.2966820783452443\r\n1885.0,0.3000148026153206\r\n1895.0,0.30334751043956937\r\n1905.0,0.30667649915215556\r\n1915.0,0.30999807021920767\r\n1925.0,0.3133085333479194\r\n1934.9999,0.3166041777158727\r\n1944.9999,0.31988140774248053\r\n1954.9999,0.3231365493613778\r\n1964.9999,0.3263659860834221\r\n1975.0,0.3295661618209161\r\n1985.0,0.3327334571553157\r\n1995.0,0.33586438534928004\r\n2005.0001000000002,0.33895549861591356\r\n2015.0001,0.3420033008870013\r\n2025.0001000000002,0.3450044371449375\r\n2035.0001,0.3479555731026271\r\n2045.0001000000002,0.35085343002372105\r\n2055.0001,0.35369478836531804\r\n2065.0000999999997,0.35647649135490406\r\n2075.0,0.35919542163183626\r\n2085.0,0.3618486128163024\r\n2095.0,0.36443308968265187\r\n2105.0,0.36694598085580493\r\n2115.0,0.3693844944929764\r\n2125.0,0.37174592138543594\r\n2135.0,0.3740276379684615\r\n2145.0,0.3762271092361411\r\n2155.0,0.37834189155778525\r\n2165.0,0.380369635392821\r\n2175.0,0.38230808790115056\r\n2184.9999000000003,0.3841550774401462\r\n2194.9999,0.385908588925961\r\n2205.0002000000004,0.38756670355366496\r\n2215.0002,0.3891274796695711\r\n2225.0000999999997,0.3905892203047256\r\n2235.0001,0.39195033068564444\r\n2245.0000999999997,0.3932092834920282\r\n2255.0001,0.3943646800169427\r\n2265.0000999999997,0.3954152366053346\r\n2275.0001,0.396359786080184\r\n2285.0001,0.3971972790392464\r\n2295.0001,0.3979267850209483\r\n2305.0001,0.398547493538137\r\n2315.0000999999997,0.3990587149785388\r\n2325.0,0.3994598779111176\r\n2335.0,0.39975054466314797\r\n2345.0,0.3999303877386853\r\n2355.0,0.39999920733059185\r\n2365.0,0.3999569269797344\r\n2375.0,0.3998035936599308\r\n2385.9999,0.3995068711307241\r\n2400.0001,0.3989358198123315\r\n2418.0,0.39788531709987474\r\n2440.0000999999997,0.3961234305968695\r\n2466.0001,0.39337596525174695\r\n2496.0000999999997,0.38933642938845003\r\n2527.9999000000003,0.38404491930419604\r\n2559.9999000000003,0.37779804116680876\r\n2592.0,0.3706668095735878\r\n2623.9998,0.36273238163665794\r\n2655.9999,0.3540847998839537\r\n2687.9997000000003,0.3448225220861471\r\n2720.0,0.3350505972157986\r\n2752.0001,0.32488030952242386\r\n2783.9999,0.31442730468664365\r\n2816.0,0.30381020688494625\r\n2847.9998,0.2931498979789269\r\n2879.9999000000003,0.28256735470063143\r\n2912.0002,0.2721829053995813\r\n2944.0,0.262114813013255\r\n2976.0000999999997,0.25247726795775094\r\n",
+   "file_name": null,
+   "wavelength_unit": "nm",
+   "reflectance_scale": "fraction",
+   "resampling_consent": false,
+   "config": {
+    "method": "sam",
+    "wavelength_range_nm": null,
+    "continuum_removal": false,
+    "normalisation": null
+   },
+   "result_key": "a2f6facd2a836fca6073400e404a29f7faced7d7e6507ee1b0ffce3b367134fc",
+   "resampled": false,
+   "n_references": 8,
+   "unknown_sha256": "fe4c6fbec6a62f15026755d68cf27e7f3d5b7cd3ec56e7c1c45818a45a4994a1",
+   "unknown_operations": [
+    "no unit conversion (input already in nm and reflectance fraction)",
+    "invalid-channel masking: 0 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)"
+   ],
+   "report": {
+    "unknown_name": "uploaded spectrum",
+    "status": "candidates_ranked",
+    "method": "sam",
+    "method_label": "Spectral Angle Mapper (SAM)",
+    "score_name": "spectral_angle_rad",
+    "score_kind": "distance",
+    "lower_is_better": true,
+    "config": {
+     "method": "sam",
+     "wavelength_range_nm": null,
+     "continuum_removal": false,
+     "normalisation": null,
+     "min_channels": 30,
+     "min_span_nm": 100.0
+    },
+    "candidates": [
+     {
+      "rank": 1,
+      "reference_name": "Olivine (GDS71.b)",
+      "mineral_name": "Olivine",
+      "catalogue_key": "olivine_gds71b",
+      "sample_id": "GDS71.b",
+      "spectrometer_code": "BECKb",
+      "instrument_family": "BECK",
+      "method": "sam",
+      "method_label": "Spectral Angle Mapper (SAM)",
+      "score_name": "spectral_angle_rad",
+      "score": 0.2959697876528273,
+      "score_kind": "distance",
+      "score_units": "radians",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.02620842447180538,
+      "n_channels": 467,
+      "wavelength_range_nm": [
+       229.1,
+       2655.9999
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "restriction to channels valid in both spectra"
+      ],
+      "unknown_operations": [
+       "no unit conversion (input already in nm and reflectance fraction)",
+       "invalid-channel masking: 0 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 13 channel(s) excluded"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 13 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded"
+      ],
+      "warnings": [
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Filename labels are reproduced verbatim; their meaning is not defined in the ASCII archive and is not interpreted here.",
+       "'Fo91' is a label in the filename/title; the composition measurement behind it is not part of this archive.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed.",
+       "This sample has 13 deleted channels (3 near 0.21-0.22 um, 10 at 2.688-2.976 um), more than most catalogue entries.",
+       "GDS71.a (Fo91, '65um') is the sibling Beckman spectrum; GDS70.a-d are labelled Fo89, not Fo91."
+      ],
+      "details": {
+       "spectral_angle_deg": 16.957819695890187
+      },
+      "resolution_status": "fwhm_unknown",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 2,
+      "reference_name": "Labradorite (HS17.3B)",
+      "mineral_name": "Labradorite",
+      "catalogue_key": "labradorite_hs17_3b",
+      "sample_id": "HS17.3B",
+      "spectrometer_code": "BECKc",
+      "instrument_family": "BECK",
+      "method": "sam",
+      "method_label": "Spectral Angle Mapper (SAM)",
+      "score_name": "spectral_angle_rad",
+      "score": 0.32217821212463266,
+      "score_kind": "distance",
+      "score_units": "radians",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.025730748419560412,
+      "n_channels": 477,
+      "wavelength_range_nm": [
+       221.1,
+       2976.0000999999997
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "restriction to channels valid in both spectra"
+      ],
+      "unknown_operations": [
+       "no unit conversion (input already in nm and reflectance fraction)",
+       "invalid-channel masking: 0 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 3 channel(s) excluded"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 3 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded"
+      ],
+      "warnings": [
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed.",
+       "This is the only Beckman labradorite. It has one deleted channel at 0.843 um in addition to two at the short-wavelength end.",
+       "Plagioclase generally shows few strong VNIR absorptions, so this entry may be of limited use for VNIR discrimination (general expectation; not tested on this spectrum)."
+      ],
+      "details": {
+       "spectral_angle_deg": 18.45945180581202
+      },
+      "resolution_status": "fwhm_unknown",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 3,
+      "reference_name": "Gypsum (HS333.3B)",
+      "mineral_name": "Gypsum",
+      "catalogue_key": "gypsum_hs333_3b",
+      "sample_id": "HS333.3B",
+      "spectrometer_code": "BECKa",
+      "instrument_family": "BECK",
+      "method": "sam",
+      "method_label": "Spectral Angle Mapper (SAM)",
+      "score_name": "spectral_angle_rad",
+      "score": 0.34790896054419307,
+      "score_kind": "distance",
+      "score_units": "radians",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.030639186210519198,
+      "n_channels": 477,
+      "wavelength_range_nm": [
+       221.1,
+       2976.0000999999997
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "restriction to channels valid in both spectra"
+      ],
+      "unknown_operations": [
+       "no unit conversion (input already in nm and reflectance fraction)",
+       "invalid-channel masking: 0 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 3 channel(s) excluded"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 3 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded"
+      ],
+      "warnings": [
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Filename labels are reproduced verbatim; their meaning is not defined in the ASCII archive and is not interpreted here.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed.",
+       "SU2202 (BECKa) is the only other Beckman gypsum. HS333.3B was chosen provisionally because the same sample also appears in the ASD and Nicolet files (not used here)."
+      ],
+      "details": {
+       "spectral_angle_deg": 19.933715093965745
+      },
+      "resolution_status": "fwhm_unknown",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 4,
+      "reference_name": "Enstatite (NMNH128288)",
+      "mineral_name": "Enstatite",
+      "catalogue_key": "enstatite_nmnh128288",
+      "sample_id": "NMNH128288",
+      "spectrometer_code": "BECKc",
+      "instrument_family": "BECK",
+      "method": "sam",
+      "method_label": "Spectral Angle Mapper (SAM)",
+      "score_name": "spectral_angle_rad",
+      "score": 0.37854814675471227,
+      "score_kind": "distance",
+      "score_units": "radians",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.02196528910377571,
+      "n_channels": 475,
+      "wavelength_range_nm": [
+       242.10002,
+       2976.0000999999997
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "restriction to channels valid in both spectra"
+      ],
+      "unknown_operations": [
+       "no unit conversion (input already in nm and reflectance fraction)",
+       "invalid-channel masking: 0 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 5 channel(s) excluded"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 5 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded"
+      ],
+      "warnings": [
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed.",
+       "UNRESOLVED: whether an Fe-bearing orthopyroxene (Bronzite HS9.3B, BECKc, Record 2033; Hypersthene NMNHC2368, BECKb, Record 5268; or the Hypersthene PYX02.a-h BECKc series) is a better Mars-relevant reference cannot be decided from this archive, which carries no compositions. This enstatite is the only Beckman enstatite."
+      ],
+      "details": {
+       "spectral_angle_deg": 21.689211151543923
+      },
+      "resolution_status": "fwhm_unknown",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 5,
+      "reference_name": "Kaolinite (KGa-1)",
+      "mineral_name": "Kaolinite",
+      "catalogue_key": "kaolinite_kga1",
+      "sample_id": "KGa-1",
+      "spectrometer_code": "BECKb",
+      "instrument_family": "BECK",
+      "method": "sam",
+      "method_label": "Spectral Angle Mapper (SAM)",
+      "score_name": "spectral_angle_rad",
+      "score": 0.400513435858488,
+      "score_kind": "distance",
+      "score_units": "radians",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.007470358443068259,
+      "n_channels": 478,
+      "wavelength_range_nm": [
+       221.1,
+       2976.0000999999997
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "restriction to channels valid in both spectra"
+      ],
+      "unknown_operations": [
+       "no unit conversion (input already in nm and reflectance fraction)",
+       "invalid-channel masking: 0 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 2 channel(s) excluded"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 2 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded"
+      ],
+      "warnings": [
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Filename labels are reproduced verbatim; their meaning is not defined in the ASCII archive and is not interpreted here.",
+       "'(wxl)' must NOT be read as a crystallinity statement; the archive does not define it.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed."
+      ],
+      "details": {
+       "spectral_angle_deg": 22.947729512974966
+      },
+      "resolution_status": "fwhm_unknown",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 6,
+      "reference_name": "Montmorillonite (SWy-1)",
+      "mineral_name": "Montmorillonite",
+      "catalogue_key": "montmorillonite_swy1",
+      "sample_id": "SWy-1",
+      "spectrometer_code": "BECKb",
+      "instrument_family": "BECK",
+      "method": "sam",
+      "method_label": "Spectral Angle Mapper (SAM)",
+      "score_name": "spectral_angle_rad",
+      "score": 0.40798379430155624,
+      "score_kind": "distance",
+      "score_units": "radians",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.19161870805619413,
+      "n_channels": 478,
+      "wavelength_range_nm": [
+       221.1,
+       2976.0000999999997
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "restriction to channels valid in both spectra"
+      ],
+      "unknown_operations": [
+       "no unit conversion (input already in nm and reflectance fraction)",
+       "invalid-channel masking: 0 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 2 channel(s) excluded"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 2 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded"
+      ],
+      "warnings": [
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "NOT representative of Martian Fe/Mg smectites. Montmorillonite is an Al-rich smectite species; Fe/Mg smectites such as nontronite and saponite are different minerals. This entry is a montmorillonite reference only.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed."
+      ],
+      "details": {
+       "spectral_angle_deg": 23.375749523212697
+      },
+      "resolution_status": "fwhm_unknown",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 7,
+      "reference_name": "Jarosite (JR2501)",
+      "mineral_name": "Jarosite",
+      "catalogue_key": "jarosite_jr2501",
+      "sample_id": "JR2501",
+      "spectrometer_code": "BECKb",
+      "instrument_family": "BECK",
+      "method": "sam",
+      "method_label": "Spectral Angle Mapper (SAM)",
+      "score_name": "spectral_angle_rad",
+      "score": 0.5996025023577504,
+      "score_kind": "distance",
+      "score_units": "radians",
+      "lower_is_better": true,
+      "score_gap_to_next": 0.24981914166036212,
+      "n_channels": 479,
+      "wavelength_range_nm": [
+       213.10002,
+       2976.0000999999997
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "restriction to channels valid in both spectra"
+      ],
+      "unknown_operations": [
+       "no unit conversion (input already in nm and reflectance fraction)",
+       "invalid-channel masking: 0 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 1 channel(s) excluded"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 1 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded"
+      ],
+      "warnings": [
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Filename labels are reproduced verbatim; their meaning is not defined in the ASCII archive and is not interpreted here.",
+       "NATURAL/SYNTHETIC ORIGIN IS UNKNOWN. Do not describe this sample as natural. Four other Beckman jarosite spectra (GDS98, GDS99, GDS100, GDS101) are labelled 'Syn'; this one is not, which does not establish that it is natural.",
+       "Chosen provisionally; GDS99 'K_200C_Syn' (BECKa) was the earlier candidate."
+      ],
+      "details": {
+       "spectral_angle_deg": 34.35469277058209
+      },
+      "resolution_status": "fwhm_unknown",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     },
+     {
+      "rank": 8,
+      "reference_name": "Hematite (GDS27)",
+      "mineral_name": "Hematite",
+      "catalogue_key": "hematite_gds27",
+      "sample_id": "GDS27",
+      "spectrometer_code": "BECKa",
+      "instrument_family": "BECK",
+      "method": "sam",
+      "method_label": "Spectral Angle Mapper (SAM)",
+      "score_name": "spectral_angle_rad",
+      "score": 0.8494216440181125,
+      "score_kind": "distance",
+      "score_units": "radians",
+      "lower_is_better": true,
+      "score_gap_to_next": null,
+      "n_channels": 474,
+      "wavelength_range_nm": [
+       248.10001,
+       2976.0000999999997
+      ],
+      "preprocessing": [
+       "grid compatibility check (no resampling)",
+       "restriction to channels valid in both spectra"
+      ],
+      "unknown_operations": [
+       "no unit conversion (input already in nm and reflectance fraction)",
+       "invalid-channel masking: 0 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 6 channel(s) excluded"
+      ],
+      "reference_operations": [
+       "invalid-channel masking: 6 of 480 channels flagged invalid (USGS sentinel -1.23e34, NaN or infinity)",
+       "channel exclusion (not valid in both spectra): 0 channel(s) excluded"
+      ],
+      "warnings": [
+       "Spectral resolution (FWHM) is unavailable for 'uploaded spectrum'; resolution differences between the two spectra could not be assessed."
+      ],
+      "limitations": [
+       "Laboratory reflectance of a prepared sample (USGS splib07). It is not equivalent to a remote or planetary observation, which is affected by illumination geometry, atmosphere, mixing, grain size, coatings and instrument response.",
+       "Natural vs synthetic origin, crystallinity and grain size are not stated in the ASCII archive and are not claimed.",
+       "10 other Beckman hematite spectra exist (e.g. GDS69.a-g size-labelled series, WS161, HS45.3, FE2602); this one was chosen provisionally."
+      ],
+      "details": {
+       "spectral_angle_deg": 48.66827522930168
+      },
+      "resolution_status": "fwhm_unknown",
+      "interpretation": "Numerical spectral similarity only. This is not a mineral identification and the score is not a probability or confidence level."
+     }
+    ],
+    "excluded": [],
+    "caveats": [
+     "Scores rank numerical similarity between spectra over the channels compared. They are not probabilities and do not establish mineral identity.",
+     "A strong numerical match is not a scientifically reliable identification. That requires diagnostic absorption features, geological context and, ideally, independent measurements.",
+     "Reflectance spectra alone do not determine elemental composition.",
+     "Reference spectra are laboratory measurements of prepared samples and are not equivalent to remote or planetary observations.",
+     "Only the supplied reference spectra were compared. A material that is not in the reference set cannot appear as a candidate, and the best-ranked candidate may still be wrong.",
+     "8 reference spectra were supplied; 8 were scored and 0 could not be compared."
+    ]
+   },
+   "comparisons": {
+    "1": {
+     "reference_name": "Olivine (GDS71.b)",
+     "score": 0.2959697876528273,
+     "wavelength_range_nm": [
+      229.1,
+      2655.9999
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "restriction to channels valid in both spectra"
+     ],
+     "arrays_sha256": "a82141b23c9d72f1cac490aa732016714e63ecfcedbd18be39296bae3200e6f8"
+    },
+    "2": {
+     "reference_name": "Labradorite (HS17.3B)",
+     "score": 0.32217821212463266,
+     "wavelength_range_nm": [
+      221.1,
+      2976.0000999999997
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "restriction to channels valid in both spectra"
+     ],
+     "arrays_sha256": "ac10957043d14ae865ba753a04a1e4d07180da91230e7ab9ea6c6cc5d82e6754"
+    },
+    "3": {
+     "reference_name": "Gypsum (HS333.3B)",
+     "score": 0.34790896054419307,
+     "wavelength_range_nm": [
+      221.1,
+      2976.0000999999997
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "restriction to channels valid in both spectra"
+     ],
+     "arrays_sha256": "ac87baf52a75c239f9e11c54dad622b6016307034d6de78edc1b4f29e4556230"
+    },
+    "4": {
+     "reference_name": "Enstatite (NMNH128288)",
+     "score": 0.37854814675471227,
+     "wavelength_range_nm": [
+      242.10002,
+      2976.0000999999997
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "restriction to channels valid in both spectra"
+     ],
+     "arrays_sha256": "73cb4e379e4a0b2a7dc6d6438721e858a947b8e8e1f540c6010c7c6d9498928f"
+    },
+    "5": {
+     "reference_name": "Kaolinite (KGa-1)",
+     "score": 0.400513435858488,
+     "wavelength_range_nm": [
+      221.1,
+      2976.0000999999997
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "restriction to channels valid in both spectra"
+     ],
+     "arrays_sha256": "e6cc4cd479301f4897ac55651acc70866f1cf263a00ec95a6e054dc6a4c6edc3"
+    },
+    "6": {
+     "reference_name": "Montmorillonite (SWy-1)",
+     "score": 0.40798379430155624,
+     "wavelength_range_nm": [
+      221.1,
+      2976.0000999999997
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "restriction to channels valid in both spectra"
+     ],
+     "arrays_sha256": "e8d254f07bfb5847c544a76da71f51a984d56d755720b3775b66d59216a25128"
+    },
+    "7": {
+     "reference_name": "Jarosite (JR2501)",
+     "score": 0.5996025023577504,
+     "wavelength_range_nm": [
+      213.10002,
+      2976.0000999999997
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "restriction to channels valid in both spectra"
+     ],
+     "arrays_sha256": "9b68c195123e11b9c2ae202818e45992a4e51ef7e416faa77c664db042ecf67c"
+    },
+    "8": {
+     "reference_name": "Hematite (GDS27)",
+     "score": 0.8494216440181125,
+     "wavelength_range_nm": [
+      248.10001,
+      2976.0000999999997
+     ],
+     "preprocessing": [
+      "grid compatibility check (no resampling)",
+      "restriction to channels valid in both spectra"
+     ],
+     "arrays_sha256": "b46726e05c33ed3935e7e310184b8e7b3d202dc15796182f819600d930100bbd"
+    }
+   }
+  }
+ }
+}

@@ -8,14 +8,13 @@ visualisation layers; this module only handles Streamlit rendering.
 
 from __future__ import annotations
 
-import hashlib
-import io
 from dataclasses import dataclass
 
 import pandas as pd
 import streamlit as st
 
-from src.data.loader import LoadResult, load_spectral_csv
+from src.data.loader import LoadResult
+from src.services.spectrum_workflow import LoadedUpload, load_upload
 from src.spectral.analysis import (
     compute_summary_statistics,
     find_peak_reflectance,
@@ -34,6 +33,7 @@ class UploadedSpectrum:
     content: bytes
     file_name: str | None
     sha256: str
+    loaded: LoadedUpload | None = None   # the shared workflow's view of the same upload
 
 
 def upload_and_validate(show_header: bool = True) -> UploadedSpectrum | None:
@@ -57,8 +57,8 @@ def upload_and_validate(show_header: bool = True) -> UploadedSpectrum | None:
         st.info("Upload a CSV file to begin spectral analysis.")
         return None
 
-    content = uploaded_file.getvalue()
-    result: LoadResult = load_spectral_csv(io.BytesIO(content))
+    loaded = load_upload(uploaded_file.getvalue(), getattr(uploaded_file, "name", None))
+    result: LoadResult = loaded.load
 
     # --- Validation feedback ---
     _render_validation_feedback(result)
@@ -78,9 +78,10 @@ def upload_and_validate(show_header: bool = True) -> UploadedSpectrum | None:
 
     return UploadedSpectrum(
         data=df,
-        content=content,
-        file_name=getattr(uploaded_file, "name", None),
-        sha256=hashlib.sha256(content).hexdigest(),
+        content=loaded.content,
+        file_name=loaded.file_name,
+        sha256=loaded.sha256,
+        loaded=loaded,
     )
 
 

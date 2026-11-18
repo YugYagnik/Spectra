@@ -9,25 +9,24 @@ Matching runs only when the user presses the compare button, and its result
 is stored in ``st.session_state`` under a key built from the file's SHA-256,
 the units, the resampling decision and the settings.  Any change to those
 makes the stored result stale; it is then hidden, never shown as current.
+
+All orchestration (preparation, reference-grid choice, resampling rules,
+matching, result keys) is done by ``src.services.spectrum_workflow``; this
+module only renders it and holds the Streamlit session state.
 """
 
 from __future__ import annotations
 
-import hashlib
 import json
-from dataclasses import asdict
 
 import streamlit as st
 
-from src.spectral.matching import METHODS, MatchConfig, comparison_data, match
-from src.spectral.preprocessing import resample_linear
+from src.services import spectrum_workflow as workflow
+from src.spectral.matching import METHODS, MatchConfig
 from src.spectral.user_input import (
     REFLECTANCE_SCALES,
     WAVELENGTH_UNITS,
     PreparedUpload,
-    assess_units,
-    plan_grid_alignment,
-    prepare_upload,
 )
 from src.ui import presenters
 from src.ui.components import UploadedSpectrum, render_dataset_overview, upload_and_validate
@@ -76,7 +75,7 @@ def render() -> None:
 # ---------------------------------------------------------------------------
 
 def _render_units(upload: UploadedSpectrum) -> PreparedUpload | None:
-    assessment = assess_units(upload.data)
+    assessment = workflow.assess(upload.loaded)
     st.subheader("Units")
     tag = upload.sha256[:16]          # a new file starts with fresh choices
     col1, col2 = st.columns(2)
@@ -104,12 +103,7 @@ def _render_units(upload: UploadedSpectrum) -> PreparedUpload | None:
                 "that cannot be determined reliably from the values.")
         return None
 
-    prepared = prepare_upload(
-        upload.data, wl_unit, rf_scale,
-        name=upload.file_name or "uploaded spectrum",
-        source_file=upload.file_name, content_sha256=upload.sha256,
-        assessment=assessment,
-    )
+    prepared = workflow.prepare_spectrum(upload.loaded, wl_unit, rf_scale, assessment=assessment)
     for error in prepared.errors:
         st.error(error)
     for warning in prepared.warnings:
@@ -128,18 +122,6 @@ def _render_units(upload: UploadedSpectrum) -> PreparedUpload | None:
 # Comparison
 # ---------------------------------------------------------------------------
 
-def _result_key(upload: UploadedSpectrum, prepared: PreparedUpload, resample: bool,
-                config: MatchConfig) -> str:
-    parts = {
-        "sha256": upload.sha256,
-        "wavelength_unit": prepared.wavelength_unit,
-        "reflectance_scale": prepared.reflectance_scale,
-        "resample": resample,
-        "config": asdict(config),
-    }
-    return hashlib.sha256(json.dumps(parts, sort_keys=True).encode()).hexdigest()
-
-
 def _render_comparison(upload: UploadedSpectrum, prepared: PreparedUpload) -> None:
     st.subheader("Compare with reference spectra")
     st.caption("Ranks how numerically similar your spectrum is to USGS laboratory "
@@ -150,12 +132,10 @@ def _render_comparison(upload: UploadedSpectrum, prepared: PreparedUpload) -> No
         st.warning(load.message)
         return
     refs = load.references
-    target = refs[0]
-    target_name = f"USGS Beckman grid ({target.n_channels} channels)"
-    plan = plan_grid_alignment(prepared.spectrum, target,
-                               min_measured_points=MatchConfig().min_channels,
-                               target_name=target_name)
+    alignment = workflow.plan_alignment(prepared.spectrum, refs)
+    plan = alignment.plan
 
+    consent = False
     if plan.needs_resampling:
         st.markdown("**Your wavelengths differ from the reference wavelengths**")
         st.markdown(presenters.GRID_EXPLANATION)
@@ -183,22 +163,21 @@ def _render_comparison(upload: UploadedSpectrum, prepared: PreparedUpload) -> No
     if config is None:
         return
 
-    key = _result_key(upload, prepared, plan.needs_resampling, config)
+    key = workflow.result_key(upload.sha256, prepared.wavelength_unit, prepared.reflectance_scale,
+                              plan.needs_resampling, config)
     stored = st.session_state.get(RESULT_STATE)
-    if submitted and (stored is None or stored["key"] != key):
-        unknown = prepared.spectrum
-        if plan.needs_resampling:
-            unknown = resample_linear(unknown, target.wavelength_nm, target_name=target_name)
-        report = match(unknown, refs, config)
-        stored = {"key": key, "report": report, "unknown": unknown, "config": config,
-                  "resampled": plan.needs_resampling, "n_references": len(refs)}
+    if not isinstance(stored, workflow.MatchOutcome):
+        stored = None              # e.g. a pre-Stage 1 dict left in a live session
+    if submitted and (stored is None or stored.key != key):
+        stored = workflow.execute_match(prepared, alignment, config, refs,
+                                        resampling_consent=consent)
         st.session_state[RESULT_STATE] = stored
         st.session_state[RUN_COUNT_STATE] = st.session_state.get(RUN_COUNT_STATE, 0) + 1
 
     if stored is None:
         st.caption(f"Choose the settings and press “{COMPARE_BUTTON}”.")
         return
-    if stored["key"] != key:
+    if stored.key != key:
         st.info("The file, units, resampling approval or settings have changed since the "
                 f"last comparison, so those results are no longer shown. Press "
                 f"“{COMPARE_BUTTON}” to compare again.")
@@ -227,20 +206,21 @@ def _settings_form() -> tuple[MatchConfig | None, bool]:
                                      key="match_normalisation")
         submitted = st.form_submit_button(COMPARE_BUTTON, type="primary")
     try:
-        config = MatchConfig(
-            method=method,
-            wavelength_range_nm=(lo, hi) if restrict else None,
-            continuum_removal=bool(continuum),
-            normalisation=normalisation,
-        )
-    except ValueError as exc:        # invalid user settings, e.g. range too narrow
-        st.error(f"These settings cannot be used: {exc}")
+        config = workflow.build_match_config({
+            "method": method,
+            "wavelength_range_nm": (lo, hi) if restrict else None,
+            "continuum_removal": bool(continuum),
+            "normalisation": normalisation,
+        })
+    except workflow.WorkflowError as exc:   # invalid user settings, e.g. range too narrow
+        st.error(f"These settings cannot be used: {exc.message}")
         return None, False
     return config, submitted
 
 
-def _render_results(stored: dict, upload: UploadedSpectrum, prepared: PreparedUpload) -> None:
-    report, config = stored["report"], stored["config"]
+def _render_results(stored: workflow.MatchOutcome, upload: UploadedSpectrum,
+                    prepared: PreparedUpload) -> None:
+    report, config = stored.report, stored.config
     st.markdown("**Results**")
     st.caption(" · ".join(presenters.config_summary(config)))
     st.markdown(presenters.method_explanation(report.method))
@@ -251,7 +231,7 @@ def _render_results(stored: dict, upload: UploadedSpectrum, prepared: PreparedUp
         st.warning("None of the reference spectra could be compared with your spectrum. "
                    "The reasons are listed below.")
     st.markdown("\n".join(f"- {note}" for note in
-                          presenters.interpretation_notes(report, stored["n_references"])))
+                          presenters.interpretation_notes(report, stored.n_references)))
 
     for warning in presenters.unique_warnings(report):
         st.warning(warning)
@@ -266,12 +246,12 @@ def _render_results(stored: dict, upload: UploadedSpectrum, prepared: PreparedUp
         rank = st.selectbox("Show comparison for", list(labels), format_func=labels.get,
                             key="match_detail_rank")
         cand = report.candidates[rank - 1]
-        cd = comparison_data(stored["unknown"], cand.reference, config)
+        cd = workflow.comparison_for(stored, rank)
         st.plotly_chart(comparison_figure(cd), key="match_detail_figure")
         if cand.limitations:
             st.caption("Reference limitations: " + " ".join(cand.limitations))
 
-    payload = presenters.export_payload(report, prepared, resampled=stored["resampled"],
+    payload = presenters.export_payload(report, prepared, resampled=stored.resampled,
                                         file_name=upload.file_name,
                                         content_sha256=upload.sha256)
     st.download_button("Download results (JSON)",

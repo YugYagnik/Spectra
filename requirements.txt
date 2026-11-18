@@ -2,6 +2,15 @@
 streamlit==1.66.1
 pandas==3.1.0
 plotly==7.1.0
+# numpy is imported directly by src/spectral and src/data (previously only
+# installed as a pandas dependency); this pins the version already in use.
+numpy==2.5.4
+
+# FastAPI backend (src/api)
+fastapi==0.163.2
+uvicorn==0.54.0           # ASGI server (already installed with Streamlit)
+python-multipart==0.0.33  # multipart form/file uploads (already installed with Streamlit)
 
 # Development / testing dependencies
 pytest==8.3.5
+httpx==0.28.1             # required by fastapi.testclient

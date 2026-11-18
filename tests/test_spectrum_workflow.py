@@ -294,6 +294,44 @@ class TestResultKey:
         assert a.key == b.key
 
 
+class TestUseDetectedUnits:
+    def test_detected_units_used_when_requested(self, library):
+        out = wf.run_match(ON_GRID, None, None, None, False, SAM, library, use_detected_units=True)
+        assert (out.prepared.wavelength_unit, out.prepared.reflectance_scale) == ("nm", "fraction")
+        explicit = wf.run_match(ON_GRID, None, "nm", "fraction", False, SAM, library)
+        assert out.key == explicit.key and out.report.to_dict() == explicit.report.to_dict()
+
+    def test_off_by_default(self, library):
+        with pytest.raises(wf.WorkflowError) as e:
+            wf.run_match(ON_GRID, None, None, None, False, SAM, library)
+        assert _code(e) == wf.UNITS_REQUIRED
+
+    def test_ambiguous_units_still_required(self, library):
+        content = _csv(GRID / 1000, np.full(GRID.size, 0.4))      # looks like µm: never assumed
+        with pytest.raises(wf.WorkflowError) as e:
+            wf.run_match(content, None, None, None, False, SAM, library, use_detected_units=True)
+        assert _code(e) == wf.UNITS_REQUIRED
+
+    def test_given_unit_wins_over_detection(self, library):
+        out = wf.run_match(_csv(GRID, np.full(GRID.size, 40.0)), None, None, None, False, SAM,
+                           library, use_detected_units=True)
+        assert out.prepared.reflectance_scale == "percent"
+        with pytest.raises(wf.WorkflowError) as e:                # explicit wrong choice is checked
+            wf.run_match(_csv(GRID, np.full(GRID.size, 40.0)), None, None, "fraction", False, SAM,
+                         library, use_detected_units=True)
+        assert _code(e) == wf.INVALID_INPUT
+
+    def test_unknown_unit_rejected_before_detection(self, library):
+        with pytest.raises(wf.WorkflowError) as e:
+            wf.run_match(ON_GRID, None, "furlong", None, False, SAM, library, use_detected_units=True)
+        assert _code(e) == wf.INVALID_INPUT
+
+    def test_outcome_carries_upload_and_alignment(self, library):
+        out = wf.run_match(OFF_GRID, "f.csv", "nm", "fraction", True, SAM, library)
+        assert out.upload is not None and out.upload.file_name == "f.csv"
+        assert out.alignment is not None and out.alignment.needs_resampling
+
+
 # -- step functions used by the Streamlit page --------------------------------------
 
 class TestSteps:

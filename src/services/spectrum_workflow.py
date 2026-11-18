@@ -30,7 +30,7 @@ from __future__ import annotations
 import hashlib
 import io
 import json
-from dataclasses import asdict, dataclass, fields
+from dataclasses import asdict, dataclass, fields, replace
 from typing import Any, Mapping
 
 from src.data.loader import LoadResult, load_spectral_csv
@@ -134,6 +134,8 @@ class MatchOutcome:
     resampled: bool
     n_references: int
     prepared: PreparedUpload
+    alignment: Alignment | None = None   # the grid plan the run was based on
+    upload: LoadedUpload | None = None   # set by run_match (loader warnings, file info)
 
 
 @dataclass(frozen=True)
@@ -308,6 +310,7 @@ def execute_match(prepared: PreparedUpload, alignment: Alignment, config: MatchC
         resampled=alignment.needs_resampling,
         n_references=len(references),
         prepared=prepared,
+        alignment=alignment,
     )
 
 
@@ -345,8 +348,7 @@ def inspect_upload(content: bytes, file_name: str | None = None, wavelength_unit
         return Inspection(upload, None, wavelength_unit, reflectance_scale, None, None, None)
     _check_known_units(wavelength_unit, reflectance_scale)
     assessment = assess(upload)
-    wl = wavelength_unit if wavelength_unit is not None else assessment.wavelength_unit
-    rf = reflectance_scale if reflectance_scale is not None else assessment.reflectance_scale
+    wl, rf = _effective_units(assessment, wavelength_unit, reflectance_scale)
     if wl is None or rf is None:
         return Inspection(upload, assessment, wl, rf, None, None, None)
     prepared = prepare_spectrum(upload, wl, rf, assessment=assessment)
@@ -357,23 +359,41 @@ def inspect_upload(content: bytes, file_name: str | None = None, wavelength_unit
     return Inspection(upload, assessment, wl, rf, prepared, library, alignment)
 
 
+def _effective_units(assessment: UnitAssessment, wavelength_unit: str | None,
+                     reflectance_scale: str | None) -> tuple[str | None, str | None]:
+    """Given units win; otherwise the detected unit, which is set only when unambiguous."""
+    return (wavelength_unit if wavelength_unit is not None else assessment.wavelength_unit,
+            reflectance_scale if reflectance_scale is not None else assessment.reflectance_scale)
+
+
 def run_match(content: bytes, file_name: str | None, wavelength_unit: str | None,
               reflectance_scale: str | None, resampling_consent: bool,
               config: MatchConfig | Mapping[str, Any],
-              library: ReferenceLoad | None = None) -> MatchOutcome:
+              library: ReferenceLoad | None = None, *,
+              use_detected_units: bool = False) -> MatchOutcome:
     """
     The whole workflow in one call.  Raises ``WorkflowError`` for every
     expected failure, in the order the page encounters them: invalid CSV,
     missing/unknown units, failed preparation, invalid settings, unavailable
     library, blocked resampling, missing consent.
+
+    ``use_detected_units=True`` fills an omitted unit with the detected one,
+    exactly as the Streamlit page pre-selects it and as ``inspect_upload``
+    reports it.  Detection only reports a unit when the values are
+    unambiguous (``assess_units``); otherwise ``units_required`` is raised.
     """
     upload = load_upload(content, file_name)
     assessment = assess(upload)                       # invalid_input if the CSV failed
+    _check_known_units(wavelength_unit, reflectance_scale)
+    if use_detected_units:
+        wavelength_unit, reflectance_scale = _effective_units(
+            assessment, wavelength_unit, reflectance_scale)
     prepared = prepare_spectrum(upload, wavelength_unit, reflectance_scale, assessment=assessment)
     if not prepared.ok:
         raise WorkflowError(INVALID_INPUT, " ".join(prepared.errors), details=prepared.errors)
     match_config = build_match_config(config)
     library = _require_library(library)
     alignment = plan_alignment(prepared.spectrum, library.references)
-    return execute_match(prepared, alignment, match_config, library.references,
-                         resampling_consent=resampling_consent)
+    outcome = execute_match(prepared, alignment, match_config, library.references,
+                            resampling_consent=resampling_consent)
+    return replace(outcome, upload=upload)

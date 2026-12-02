@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="sky" cx="70%" cy="50%" r="80%">
+      <stop offset="0" stop-color="#132034"/>
+      <stop offset="1" stop-color="#04070d"/>
+    </radialGradient>
+    <radialGradient id="body" cx="38%" cy="34%" r="72%">
+      <stop offset="0" stop-color="#f3efe4"/>
+      <stop offset="0.5" stop-color="#cbbfa6"/>
+      <stop offset="0.85" stop-color="#7d725f"/>
+      <stop offset="1" stop-color="#2f2a22"/>
+    </radialGradient>
+    <radialGradient id="shade" cx="32%" cy="30%" r="85%">
+      <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.8"/>
+    </radialGradient>
+    <clipPath id="disc"><circle cx="1120" cy="450" r="310"/></clipPath>
+    <radialGradient id="giant" cx="40%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#d9b88a"/>
+      <stop offset="1" stop-color="#4a3622"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="300" cy="140" r="210" fill="url(#giant)" opacity="0.28"/>
+  <g fill="#f5f3ee">
+    <circle cx="620" cy="80" r="1.2" opacity="0.6"/><circle cx="700" cy="640" r="1" opacity="0.5"/>
+    <circle cx="120" cy="720" r="1.1" opacity="0.5"/><circle cx="1540" cy="110" r="1.2" opacity="0.6"/>
+    <circle cx="1500" cy="800" r="0.9" opacity="0.5"/>
+  </g>
+  <circle cx="1120" cy="450" r="310" fill="url(#body)"/>
+  <g clip-path="url(#disc)" fill="none" stroke="#9a5a3a" stroke-opacity="0.55" stroke-linecap="round">
+    <path d="M820 330C960 300 1080 420 1250 360S1400 300 1450 320" stroke-width="5"/>
+    <path d="M840 520C990 470 1100 560 1260 520S1390 470 1440 500" stroke-width="4"/>
+    <path d="M900 640C1010 600 1140 680 1300 620" stroke-width="3"/>
+    <path d="M960 200C1040 330 1060 470 1020 700" stroke-width="3"/>
+    <path d="M1260 180C1210 330 1240 500 1320 720" stroke-width="4"/>
+  </g>
+  <circle cx="1120" cy="450" r="310" fill="url(#shade)"/>
+</svg>

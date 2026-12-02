@@ -24,10 +24,12 @@ def render() -> None:
     with a, st.container(border=True):
         st.markdown("#### Analyse a reflectance spectrum")
         st.markdown(
-            "Upload a spectrum as a CSV file. Spectra checks the data, plots it and "
-            "reports basic measurements such as wavelength range and peak reflectance."
+            "Upload a spectrum as a CSV file. Spectra checks the data, plots it, reports "
+            "basic measurements and ranks its numerical similarity to USGS laboratory "
+            "reference spectra."
         )
-        st.caption("Available now. Comparison with USGS laboratory reference spectra is in development.")
+        st.caption("Available now. Comparison uses a provisional set of eight laboratory "
+                   "reference spectra; results are candidates, not identifications.")
         st.page_link(page("spectrum"), label="Open reflectance spectrum analysis",
                      icon=":material/arrow_forward:")
     with b, st.container(border=True):
@@ -67,6 +69,8 @@ def render() -> None:
         st.markdown(
             "- Validates an uploaded reflectance spectrum and explains any problems.\n"
             "- Plots the spectrum and reports basic measurements.\n"
+            "- Ranks its numerical similarity (SAM or RMSE) to eight USGS laboratory "
+            "reference spectra, with resampling only after you approve it.\n"
             "- Explains the methods it uses and where its reference data come from."
         )
     with cannot:

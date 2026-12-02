@@ -1,0 +1,18 @@
+# Render Blueprint (https://render.com/docs/blueprint-spec). Not applied
+# automatically: create the service from the Render Dashboard (New > Blueprint)
+# when you choose to deploy. See docs/DEPLOYMENT.md.
+services:
+  - type: web
+    name: spectra
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeploy: false
+    envVars:
+      # Render sets PORT (default 10000); the Dockerfile's CMD reads it.
+      - key: SPECTRA_API_MAX_UPLOAD_BYTES
+        value: "2097152"
+      # Only needed if a frontend on ANOTHER origin calls this API:
+      # - key: SPECTRA_CORS_ORIGINS
+      #   value: https://your-frontend.example.org

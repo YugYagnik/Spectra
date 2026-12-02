@@ -1,0 +1,125 @@
+/* Spectra design tokens: the single source for colour, type and spacing. */
+:root {
+  --bg: #0b1220;
+  --sidebar: #070b14;
+  --panel: #111c2e;
+  --card: #192941;
+  --text: #f5f3ee;
+  --text-2: #aab6c5;
+  --accent: #7dd3e8;
+  --accent-2: #e6b77a;
+  --border: #26354a;
+
+  --danger: #f2998f;
+  --danger-bg: rgba(242, 153, 143, 0.1);
+  --warning: #e6b77a;
+  --warning-bg: rgba(230, 183, 122, 0.1);
+  --success: #8fd6b0;
+  --success-bg: rgba(143, 214, 176, 0.1);
+  --info-bg: rgba(125, 211, 232, 0.08);
+
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, "Cascadia Code", "SF Mono", Consolas, monospace;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 72px;
+
+  --radius-s: 8px;
+  --radius: 12px;
+  --radius-l: 20px;
+
+  --sidebar-w: 268px;
+  --content-max: 1180px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --focus: 0 0 0 3px rgba(125, 211, 232, 0.55);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4 {
+  line-height: 1.2;
+  margin: 0 0 var(--space-3);
+  font-weight: 650;
+  letter-spacing: -0.015em;
+}
+
+h1 { font-size: clamp(2rem, 1.4rem + 2.2vw, 3.1rem); }
+h2 { font-size: clamp(1.45rem, 1.2rem + 0.9vw, 2rem); }
+h3 { font-size: 1.15rem; }
+
+p { margin: 0 0 var(--space-4); }
+
+a {
+  color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+code, .mono {
+  font-family: var(--mono);
+  font-size: 0.9em;
+}
+
+:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+  border-radius: 6px;
+}
+
+::selection {
+  background: rgba(125, 211, 232, 0.3);
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.muted { color: var(--text-2); }
+.small { font-size: 0.875rem; }
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: var(--space-2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

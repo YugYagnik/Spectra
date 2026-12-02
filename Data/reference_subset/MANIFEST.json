@@ -1,0 +1,61 @@
+{
+  "description": "Byte-identical subset of the USGS splib07a ASCII archive: the members Spectra reads.",
+  "source_archive": "ASCIIdata_splib07a.zip",
+  "source_archive_sha256": "d232645740869a82aafcad5839448c50b1dc72965ce042d1374f29b7a798a91c",
+  "subset_archive": "ASCIIdata_splib07a_subset.zip",
+  "members": [
+    {
+      "member": "ASCIIdata_splib07a/splib07a_Wavelengths_BECK_Beckman_0.2-3.0_microns.txt",
+      "bytes": 8223,
+      "sha256": "b4c83d7b62a5148b9305a17f958a8cdcea4eaeaa26f2dc9e1ec05bdca25a437e"
+    },
+    {
+      "member": "ASCIIdata_splib07a/splib07a_Bandpass_(FWHM)_BECK_Beckman_in_microns.txt",
+      "bytes": 8223,
+      "sha256": "a95eeb9f6101b43ca3bcc21c32521fc12396f5c979c09168b2361254ded2721b"
+    },
+    {
+      "member": "ASCIIdata_splib07a/ChapterM_Minerals/splib07a_Hematite_GDS27_BECKa_AREF.txt",
+      "bytes": 8225,
+      "sha256": "39d4822eb489410f4080552ef086f8f04a9983c9dc157bf448a4cc110796d8f6"
+    },
+    {
+      "member": "ASCIIdata_splib07a/ChapterM_Minerals/splib07a_Olivine_GDS71.b_Fo91_lt60um_BECKb_AREF.txt",
+      "bytes": 8225,
+      "sha256": "00019ef4deab74254a0136f055e112d16b7b09f794009dd2e3debd7809350528"
+    },
+    {
+      "member": "ASCIIdata_splib07a/ChapterM_Minerals/splib07a_Enstatite_NMNH128288_BECKc_AREF.txt",
+      "bytes": 8225,
+      "sha256": "77c4bf12b8465393093b9ca64f64cbb6fca32573593a17e5357b97e2e460cfa9"
+    },
+    {
+      "member": "ASCIIdata_splib07a/ChapterM_Minerals/splib07a_Labradorite_HS17.3B_BECKc_AREF.txt",
+      "bytes": 8225,
+      "sha256": "544a6f9726d9db728333f0b185c4cea082f2d3df46f8a2b309485d95d28f7726"
+    },
+    {
+      "member": "ASCIIdata_splib07a/ChapterM_Minerals/splib07a_Jarosite_JR2501_(K)_BECKb_AREF.txt",
+      "bytes": 8225,
+      "sha256": "d840e4bf16c973300476b00eec41e6350e046fd0ac21ec17e6c7db584e5e1639"
+    },
+    {
+      "member": "ASCIIdata_splib07a/ChapterM_Minerals/splib07a_Kaolinite_KGa-1_(wxl)_BECKb_AREF.txt",
+      "bytes": 8225,
+      "sha256": "81ba783aefa30042a067747c1edb110d8336d11dfc96f9147b3211ae1f633343"
+    },
+    {
+      "member": "ASCIIdata_splib07a/ChapterM_Minerals/splib07a_Montmorillonite_SWy-1_BECKb_AREF.txt",
+      "bytes": 8225,
+      "sha256": "0005b1443df4cd7794dfc9d98f6e78b016081576aea9899e87377031fc9501a9"
+    },
+    {
+      "member": "ASCIIdata_splib07a/ChapterM_Minerals/splib07a_Gypsum_HS333.3B_(Selenite)_BECKa_AREF.txt",
+      "bytes": 8225,
+      "sha256": "8a0a890660caa6bbe63c65309df7864d58304bc1cf2c3245ef7d321ecc9557a2"
+    }
+  ],
+  "citation": "Kokaly, R.F., Clark, R.N., Swayze, G.A., Livo, K.E., Hoefen, T.M., Pearson, N.C., Wise, R.A., Benzel, W.M., Lowers, H.A., Driscoll, R.L., and Klein, A.J., 2017, USGS Spectral Library Version 7: U.S. Geological Survey Data Series 1035, 61 p., https://doi.org/10.3133/ds1035. Data release: https://doi.org/10.5066/F7RR1WDJ",
+  "license": "U.S. public domain (17 U.S.C. 105). USGS data are freely usable; attribution is requested but not legally required.",
+  "rebuild": "python scripts/build_reference_subset.py"
+}

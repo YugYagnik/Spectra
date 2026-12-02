@@ -1,0 +1,7 @@
+# Production runtime for the FastAPI backend (src/api) only.
+# Used by the Dockerfile. Does not include Streamlit, Plotly or test tools.
+numpy==2.5.4
+pandas==3.1.0
+fastapi==0.163.2
+uvicorn==0.54.0
+python-multipart==0.0.33

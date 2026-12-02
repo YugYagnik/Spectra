@@ -31,3 +31,52 @@ def max_upload_bytes() -> int:
     if value <= 0:
         raise ValueError(f"{MAX_UPLOAD_ENV_VAR} must be a positive number of bytes.")
     return value
+
+
+#: Allowance on top of the file limit for the other multipart form fields and
+#: boundaries in an upload request.
+REQUEST_OVERHEAD_BYTES = 64 * 1024
+
+
+def max_request_bytes() -> int:
+    """Largest request body accepted before any of it is read."""
+    return max_upload_bytes() + REQUEST_OVERHEAD_BYTES
+
+
+# -- cross-origin requests --------------------------------------------------------
+
+#: Comma-separated browser origins allowed to call the API from another site,
+#: e.g. "https://spectra.example.org,http://localhost:5173". Unset or empty: no
+#: CORS headers are sent (same-origin use, such as the Vite proxy or the
+#: single-service deployment, does not need them).
+CORS_ORIGINS_ENV_VAR = "SPECTRA_CORS_ORIGINS"
+
+
+def cors_origins() -> list[str]:
+    """Allowed origins, validated. Raises ValueError on a malformed entry."""
+    raw = os.environ.get(CORS_ORIGINS_ENV_VAR, "")
+    origins: list[str] = []
+    for item in raw.split(","):
+        origin = item.strip().rstrip("/")      # browsers never send a trailing slash
+        if not origin:
+            continue
+        if origin != "*" and not origin.startswith(("http://", "https://")):
+            raise ValueError(
+                f"{CORS_ORIGINS_ENV_VAR}: {item.strip()!r} is not an origin; use e.g. "
+                "https://example.org (scheme and host, no path) or *.")
+        if origin != "*" and "/" in origin.split("://", 1)[1]:
+            raise ValueError(f"{CORS_ORIGINS_ENV_VAR}: {item.strip()!r} must not contain a path.")
+        origins.append(origin)
+    return origins
+
+
+# -- serving the built frontend -----------------------------------------------------
+
+#: Path to the React production build (web/dist). When set, the API also serves
+#: the frontend, so one service hosts the whole app. Unset: API only.
+WEB_DIST_ENV_VAR = "SPECTRA_WEB_DIST"
+
+
+def web_dist_dir() -> str | None:
+    value = os.environ.get(WEB_DIST_ENV_VAR, "").strip()
+    return value or None
